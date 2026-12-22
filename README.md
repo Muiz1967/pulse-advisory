@@ -24,14 +24,13 @@ docs/            handover notes and process
 |---|---|---|---|---|
 | Midlands Supply Chain Pulse, October 2026 | /insights/midlands-supply-chain-pulse-october-2026 | Sept PMI final 51.9; ONS PPI Sept (input 8.3%, output 4.6%) | Late Oct 2026 | No. Add from the Netlify deploy download |
 | Midlands Supply Chain Pulse, November 2026 | /insights/midlands-supply-chain-pulse-november-2026 | Oct PMI final 52.8; ONS PPI Sept provisional; Chamber Q3; Make UK Q3 | Nov 2026 (restored 2 Dec 2026) | No. Restorable from Netlify deploy 6aec794142032ac7fbfc60c4 |
-| Midlands Supply Chain Pulse, December 2026 | /insights/midlands-supply-chain-pulse-december-2026 | Nov PMI final 53.0; ONS PPI Oct (10.8% / 5.1%); ONS regional productivity 2024 | 1 to 2 Dec 2026 | Yes: reports/midlands-supply-chain-pulse/2026-12 (page with logo data omitted, see note) |
+| Midlands Supply Chain Pulse, December 2026 | /insights/midlands-supply-chain-pulse-december-2026 | Nov PMI final 53.0; ONS PPI Oct (10.8% / 5.1%); ONS regional productivity 2024 | 1 to 2 Dec 2026 | Yes: reports/midlands-supply-chain-pulse/2026-12 (full live page) |
 | East Midlands supply chain article (standing insights article) | /insights/east-midlands-supply-chain-2026 | ONS 2024 regional productivity (16.8% below UK) | Sept 2026, corrected 2 Dec 2026 | No. Live copy only |
 | East Midlands Manufacturing Report (quarterly flagship) | Not issued | n/a | Q4 2026 edition planned for early January 2027, pending Chamber Q4 and Make UK Q4 | n/a |
 
 Base URL: https://www.pulse-advisory.co.uk
 
 ## Notes
-- `reports/midlands-supply-chain-pulse/2026-12/page.html` has the two embedded logo images replaced by the token `LOGO_DATA_URI_OMITTED`. The live page and the Netlify deploy hold the full file. Replace the file with the full copy from the deploy download.
 - Netlify Drop replaces the whole site. Never deploy a partial folder. Download the live deploy first, change files, then drop the full folder.
 - Every statistic needs a primary-source check and a claim table before publication. See `data-checks/` and `docs/programme-handover.md`.
 - Pre-2023 consultancy work was through 3PL Solutions Co. Ltd (Beacon Consultancy) in Sudan. Pulse Advisory never operated in Sudan. Never present earlier results as Pulse Advisory client results.
