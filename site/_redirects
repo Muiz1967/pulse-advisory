@@ -1,0 +1,42 @@
+# Consolidate .html service URLs onto their extensionless versions (301, forced).
+# Test on the deploy preview first: each old URL should land once on the clean URL with no loop.
+/services/supply-chain-diagnostic.html     /services/supply-chain-diagnostic     301!
+/services/inventory-working-capital.html   /services/inventory-working-capital   301!
+/services/otif-delivery-performance.html   /services/otif-delivery-performance   301!
+/services/sop-planning.html                /services/sop-planning                301!
+# Round 7 (18 Dec 2026): every remaining .html address 301s to its clean URL.
+/about.html                                             /about                                             301!
+/contact.html                                           /contact                                           301!
+/index.html                                             /                                                  301!
+/insights.html                                          /insights                                          301!
+/insights/15-dimensions-supply-chain-maturity.html      /insights/15-dimensions-supply-chain-maturity      301!
+/insights/96000-inventory-problem.html                  /insights/96000-inventory-problem                  301!
+/insights/ai-in-the-warehouse.html                      /insights/ai-in-the-warehouse                      301!
+/insights/east-midlands-supply-chain-2026.html          /insights/east-midlands-supply-chain-2026          301!
+/insights/midlands-supply-chain-pulse-december-2026.html /insights/midlands-supply-chain-pulse-december-2026 301!
+/insights/midlands-supply-chain-pulse-november-2026.html /insights/midlands-supply-chain-pulse-november-2026 301!
+/insights/midlands-supply-chain-pulse-october-2026.html /insights/midlands-supply-chain-pulse-october-2026 301!
+/insights/procurement-spot-purchases.html               /insights/procurement-spot-purchases               301!
+/insights/resilience-fragile-environments.html          /insights/resilience-fragile-environments          301!
+/insights/single-source-supplier-risk-checklist.html    /insights/single-source-supplier-risk-checklist    301!
+/insights/sop-implementation-guide.html                 /insights/sop-implementation-guide                 301!
+/insights/supply-chain-consultant-cost-uk.html          /insights/supply-chain-consultant-cost-uk          301!
+/insights/uk-supply-chain-market-data.html              /insights/uk-supply-chain-market-data              301!
+/insights/warehouse-pick-accuracy-benchmarks.html       /insights/warehouse-pick-accuracy-benchmarks       301!
+/locations/east-midlands.html                           /locations/east-midlands                           301!
+/locations/nottingham.html                              /locations/nottingham                              301!
+/privacy.html                                           /privacy                                           301!
+/results.html                                           /results                                           301!
+/scorecard.html                                         /scorecard                                         301!
+/scorecards.html                                        /scorecards                                        301!
+/scorecards/demand-planning.html                        /scorecards/demand-planning                        301!
+/scorecards/digital-maturity.html                       /scorecards/digital-maturity                       301!
+/scorecards/index.html                                  /scorecards                                        301!
+/scorecards/inventory-accuracy.html                     /scorecards/inventory-accuracy                     301!
+/scorecards/people-capability.html                      /scorecards/people-capability                      301!
+/scorecards/procurement-governance.html                 /scorecards/procurement-governance                 301!
+/scorecards/supply-chain-risk.html                      /scorecards/supply-chain-risk                      301!
+/scorecards/warehouse-efficiency.html                   /scorecards/warehouse-efficiency                   301!
+/services.html                                          /services                                          301!
+/services/procurement-governance.html                   /services/procurement-governance                   301!
+/services/warehouse-efficiency.html                     /services/warehouse-efficiency                     301!

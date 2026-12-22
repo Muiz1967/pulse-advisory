@@ -1,0 +1,1913 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pulse Advisory | Supply Chain Consultancy for UK Manufacturers, Nottingham</title>
+<meta name="description" content="Senior supply chain consultancy for UK mid-market manufacturers and logistics operators. Diagnostic-led, fixed price, verified results.">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5C684NY8F5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-5C684NY8F5');
+  gtag('config', 'AW-18374410458');
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ═══════════════════════════════════════════════════════════
+   RESET & TOKENS
+═══════════════════════════════════════════════════════════ */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --navy:    #0A1628;
+  --navy2:   #122040;
+  --navy3:   #1C3058;
+  --navy4:   #243B6A;
+  --cream:   #F5F0E8;
+  --cream2:  #E8E0D0;
+  --gold:    #C9A84C;
+  --gold2:   #E8C96A;
+  --gold3:   #F0D990;
+  --red:     #8B1A1A;
+  --red2:    #B02828;
+  --smoke:   #8A96A8;
+  --smoke2:  #6A7888;
+  --white:   #FFFFFF;
+  --line:    rgba(201,168,76,0.2);
+  --line2:   rgba(255,255,255,0.07);
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body:    'Barlow', system-ui, sans-serif;
+  --font-mono:    'Barlow Condensed', sans-serif;
+}
+html { scroll-behavior: smooth; font-size: 17px; }
+body {
+  background: var(--navy);
+  color: var(--cream);
+  font-family: var(--font-body);
+  font-weight: 300;
+  line-height: 1.6;
+  overflow-x: hidden;
+  cursor: default;
+}
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+button { cursor: pointer; border: none; background: none; font: inherit; }
+
+/* ═══════════════════════════════════════════════════════════
+   SCROLLBAR
+═══════════════════════════════════════════════════════════ */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--navy2); }
+::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 2px; }
+
+/* ═══════════════════════════════════════════════════════════
+   TEXTURES & OVERLAYS
+═══════════════════════════════════════════════════════════ */
+.grain {
+  position: fixed; inset: 0; pointer-events: none; z-index: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+  opacity: 0.6;
+}
+.grid-bg {
+  position: fixed; inset: 0; pointer-events: none; z-index: 0;
+  background-image:
+    linear-gradient(var(--line2) 1px, transparent 1px),
+    linear-gradient(90deg, var(--line2) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   NAVIGATION
+═══════════════════════════════════════════════════════════ */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  background: rgba(10,22,40,0.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+  transition: background 0.3s;
+}
+.nav-inner {
+  max-width: 100%; margin: 0;
+  display: flex; align-items: center;
+  padding: 0 48px; height: 72px; gap: 48px;
+}
+.nav-logo {
+  font-family: var(--font-display);
+  font-size: 28px; font-weight: 700;
+  color: var(--cream); flex-shrink: 0;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  display: flex; flex-direction: column;
+}
+.nav-logo span { color: var(--gold); }
+.nav-logo-subtitle {
+  font-family: var(--font-mono);
+  font-size: 12px; font-weight: 500;
+  letter-spacing: 0.1em;
+  color: var(--gold2);
+  text-transform: none;
+  margin-top: 3px;
+}
+.nav-links {
+  display: flex; gap: 32px; list-style: none;
+  margin-left: auto;
+}
+.nav-links a {
+  font-family: var(--font-mono);
+  font-size: 13px; font-weight: 600;
+  letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--cream2); transition: color 0.2s;
+  padding: 4px 0;
+  border-bottom: 1px solid transparent;
+}
+.nav-links a:hover, .nav-links a.active {
+  color: var(--gold);
+  border-bottom-color: var(--gold);
+}
+.nav-cta {
+  font-family: var(--font-mono);
+  font-size: 13px; font-weight: 700;
+  letter-spacing: 0.14em; text-transform: uppercase;
+  background: var(--gold);
+  color: var(--navy);
+  padding: 13px 26px;
+  transition: all 0.2s; flex-shrink: 0;
+}
+.nav-cta:hover { background: var(--gold2); }
+.nav-hamburger {
+  display: none; flex-direction: column;
+  gap: 5px; padding: 8px; margin-left: auto;
+}
+.nav-hamburger span {
+  display: block; width: 22px; height: 1.5px;
+  background: var(--cream); transition: all 0.3s;
+}
+.mobile-menu {
+  display: none; position: fixed;
+  top: 72px; left: 0; right: 0;
+  background: var(--navy2);
+  border-bottom: 1px solid var(--line);
+  z-index: 99; padding: 24px 48px;
+}
+.mobile-menu.open { display: block; }
+.mobile-menu a {
+  display: block; padding: 14px 0;
+  font-family: var(--font-mono);
+  font-size: 14px; letter-spacing: 0.14em;
+  text-transform: uppercase; color: var(--cream2);
+  border-bottom: 1px solid var(--line2);
+}
+.mobile-menu a:hover { color: var(--gold); }
+
+/* ═══════════════════════════════════════════════════════════
+   PAGE SYSTEM
+═══════════════════════════════════════════════════════════ */
+.page { display: none; padding-top: 64px; position: relative; z-index: 1; min-height: 100vh; }
+.page.active { display: block; animation: pageIn 0.5s ease both; }
+@keyframes pageIn {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ═══════════════════════════════════════════════════════════
+   LAYOUT UTILITIES
+═══════════════════════════════════════════════════════════ */
+.container { max-width: 100%; margin: 0 auto; padding: 0 48px; }
+.container-sm { max-width: 100%; margin: 0 auto; padding: 0 48px; }
+.section { padding: 72px 0; }
+.section-sm { padding: 48px 0; }
+.divider { height: 1px; background: var(--line); margin: 0; }
+
+/* TYPOGRAPHY */
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 13px; font-weight: 600;
+  letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 16px;
+}
+.h1 {
+  font-family: var(--font-display);
+  font-size: clamp(48px, 6vw, 86px);
+  font-weight: 700; line-height: 0.95;
+  letter-spacing: -0.03em;
+}
+.h2 {
+  font-family: var(--font-display);
+  font-size: clamp(38px, 4.5vw, 62px);
+  font-weight: 700; line-height: 1.0;
+  letter-spacing: -0.02em;
+}
+.h3 {
+  font-family: var(--font-display);
+  font-size: clamp(26px, 3vw, 40px);
+  font-weight: 600; line-height: 1.1;
+}
+.h4 {
+  font-family: var(--font-display);
+  font-size: 24px; font-weight: 600;
+}
+.lead {
+  font-size: 20px; font-weight: 300;
+  color: var(--smoke2); line-height: 1.65;
+}
+.body-sm { font-size: 15px; color: var(--smoke); line-height: 1.65; }
+em { font-style: italic; color: var(--gold); }
+
+/* BUTTONS */
+.btn-primary {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-family: var(--font-mono);
+  font-size: 14px; font-weight: 700;
+  letter-spacing: 0.16em; text-transform: uppercase;
+  background: var(--gold); color: var(--navy);
+  padding: 18px 36px; transition: all 0.25s;
+  border: 1.5px solid var(--gold);
+}
+.btn-primary:hover { background: var(--gold2); border-color: var(--gold2); transform: translateY(-1px); box-shadow: 0 8px 24px rgba(201,168,76,0.25); }
+.btn-outline {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-family: var(--font-mono);
+  font-size: 14px; font-weight: 700;
+  letter-spacing: 0.16em; text-transform: uppercase;
+  background: transparent; color: var(--cream);
+  padding: 17px 33px; border: 1.5px solid rgba(245,240,232,0.5);
+  transition: all 0.25s;
+}
+.btn-outline:hover { border-color: var(--cream); background: rgba(245,240,232,0.05); }
+.btn-gold-outline {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-family: var(--font-mono); font-size: 11px; font-weight: 700;
+  letter-spacing: 0.22em; text-transform: uppercase;
+  background: transparent; color: var(--gold);
+  padding: 15px 31px; border: 1.5px solid var(--gold);
+  transition: all 0.25s;
+}
+.btn-gold-outline:hover { background: var(--gold); color: var(--navy); }
+
+/* CARDS */
+.card {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid var(--line2);
+  padding: 36px; transition: all 0.25s;
+  position: relative; overflow: hidden;
+}
+.card::before {
+  content: ''; position: absolute;
+  top: 0; left: 0; right: 0; height: 2px;
+  background: var(--gold); transform: scaleX(0);
+  transform-origin: left; transition: transform 0.3s;
+}
+.card:hover { background: rgba(255,255,255,0.05); border-color: rgba(201,168,76,0.2); }
+.card:hover::before { transform: scaleX(1); }
+
+/* STAT */
+.stat-number {
+  font-family: var(--font-display);
+  font-size: 56px; font-weight: 700;
+  color: var(--gold); line-height: 1;
+  letter-spacing: -0.03em;
+}
+.stat-label { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--smoke); margin-top: 8px; }
+
+/* GRID */
+.grid-2 { display: grid; grid-template-columns: repeat(2,1fr); gap: 24px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; }
+.grid-4 { display: grid; grid-template-columns: repeat(4,1fr); gap: 20px; }
+
+/* TAG */
+.tag {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 9px; font-weight: 700;
+  letter-spacing: 0.22em; text-transform: uppercase;
+  padding: 5px 12px;
+  border: 1px solid; border-radius: 2px;
+}
+.tag-gold { color: var(--gold); border-color: rgba(201,168,76,0.4); background: rgba(201,168,76,0.08); }
+.tag-red  { color: #E88080; border-color: rgba(176,40,40,0.4); background: rgba(176,40,40,0.08); }
+.tag-blue { color: #7BB5E8; border-color: rgba(26,92,138,0.4); background: rgba(26,92,138,0.08); }
+.tag-green{ color: #70D090; border-color: rgba(39,174,96,0.3); background: rgba(39,174,96,0.06); }
+
+/* GOLD LINE */
+.gold-line {
+  display: flex; align-items: center; gap: 16px;
+  margin-bottom: 20px;
+}
+.gold-line::before {
+  content: ''; width: 48px; height: 2px;
+  background: var(--gold); flex-shrink: 0;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   PAGE 1 — HOME
+═══════════════════════════════════════════════════════════ */
+.hero {
+  min-height: calc(100vh - 64px);
+  display: flex; flex-direction: column;
+  justify-content: center;
+  padding: 48px 0;
+  position: relative;
+  overflow: hidden;
+}
+.hero::after {
+  content: '';
+  position: absolute;
+  right: -200px; top: 50%; transform: translateY(-50%);
+  width: 600px; height: 600px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(201,168,76,0.06) 0%, transparent 70%);
+  pointer-events: none;
+}
+.hero-content {
+  max-width: 100%; margin: 0; padding: 0 48px;
+  display: grid; grid-template-columns: 1fr 420px; gap: 64px; align-items: center;
+}
+.hero-overline {
+  font-family: var(--font-mono);
+  font-size: 11px; letter-spacing: 0.28em; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 28px;
+  display: flex; align-items: center; gap: 12px;
+}
+.hero-overline::before { content: ''; width: 32px; height: 1px; background: var(--gold); }
+.hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(60px, 7.5vw, 110px);
+  font-weight: 700; line-height: 0.9;
+  letter-spacing: -0.03em; margin-bottom: 28px;
+}
+.hero-title .accent { color: var(--gold); font-style: italic; display: block; }
+.hero-body {
+  font-size: 19px; font-weight: 300;
+  color: var(--smoke2); line-height: 1.7;
+  margin-bottom: 36px; max-width: 560px;
+}
+.hero-actions { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 40px; }
+.hero-proof {
+  display: flex; gap: 36px; padding-top: 24px;
+  border-top: 1px solid var(--line2);
+}
+.hero-proof-item {}
+.hero-proof-num {
+  font-family: var(--font-display);
+  font-size: 40px; font-weight: 700; color: var(--gold); line-height: 1;
+}
+.hero-proof-lbl {
+  font-family: var(--font-mono);
+  font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--smoke); margin-top: 6px;
+}
+
+/* Hero right panel */
+.hero-panel {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid var(--line);
+  padding: 40px; position: relative;
+}
+.hero-panel::before {
+  content: ''; position: absolute;
+  top: -1px; left: 32px; right: 32px;
+  height: 2px; background: var(--gold);
+}
+.hero-panel-title {
+  font-family: var(--font-mono);
+  font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 20px;
+}
+.hero-pain-item {
+  display: flex; align-items: flex-start; gap: 12px;
+  padding: 14px 0; border-bottom: 1px solid var(--line2);
+  font-size: 15px; color: var(--smoke2); line-height: 1.5;
+}
+.hero-pain-item:last-child { border-bottom: none; }
+.hero-pain-icon { color: var(--red2); font-size: 16px; flex-shrink: 0; margin-top: 2px; }
+.hero-panel-cta {
+  margin-top: 20px; padding-top: 20px;
+  border-top: 1px solid var(--line2);
+  font-family: var(--font-mono);
+  font-size: 13px; letter-spacing: 0.12em;
+  color: var(--gold2); text-transform: uppercase;
+  cursor: pointer; display: flex; align-items: center; gap: 8px;
+}
+.hero-panel-cta:hover { color: var(--gold2); }
+
+/* Problem section */
+.problem-section {
+  background: var(--cream);
+  color: var(--navy);
+  padding: 96px 0;
+}
+.problem-section .eyebrow { color: var(--red); }
+.problem-section .h2 { color: var(--navy); }
+.problem-section .lead { color: var(--navy4); }
+.problem-grid {
+  display: grid; grid-template-columns: repeat(3,1fr); gap: 2px;
+  margin-top: 56px;
+}
+.problem-card {
+  background: var(--navy); color: var(--cream);
+  padding: 40px 32px; position: relative; overflow: hidden;
+}
+.problem-card::after {
+  content: attr(data-number);
+  position: absolute; right: 24px; bottom: -16px;
+  font-family: var(--font-display);
+  font-size: 80px; font-weight: 700; color: rgba(201,168,76,0.08);
+  line-height: 1; pointer-events: none;
+}
+.problem-card-icon { font-size: 28px; margin-bottom: 16px; }
+.problem-card-title {
+  font-family: var(--font-display);
+  font-size: 22px; font-weight: 600; margin-bottom: 12px;
+}
+.problem-card-body { font-size: 14px; color: var(--smoke); line-height: 1.6; }
+.problem-card-stat {
+  font-family: var(--font-display);
+  font-size: 36px; font-weight: 700; color: var(--gold);
+  margin-top: 20px; line-height: 1;
+}
+.problem-card-stat-lbl {
+  font-family: var(--font-mono);
+  font-size: 9px; letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--smoke); margin-top: 4px;
+}
+
+/* How it works */
+.process-steps {
+  display: grid; grid-template-columns: repeat(4,1fr);
+  gap: 0; margin-top: 56px; position: relative;
+}
+.process-steps::before {
+  content: ''; position: absolute;
+  top: 28px; left: 15%; right: 15%;
+  height: 1px; background: var(--line);
+}
+.process-step { text-align: center; padding: 0 20px; }
+.process-num {
+  width: 56px; height: 56px; border-radius: 50%;
+  background: var(--navy2); border: 1.5px solid var(--gold);
+  display: flex; align-items: center; justify-content: center;
+  margin: 0 auto 20px;
+  font-family: var(--font-display);
+  font-size: 22px; font-weight: 700; color: var(--gold);
+  position: relative; z-index: 1;
+}
+.process-step-title {
+  font-family: var(--font-display);
+  font-size: 22px; font-weight: 600; margin-bottom: 10px;
+}
+.process-step-body { font-size: 15px; color: var(--smoke); line-height: 1.6; }
+
+/* Testimonial strip */
+.quote-strip {
+  background: var(--navy2);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 40px 0;
+}
+.quote-text {
+  font-family: var(--font-display);
+  font-size: clamp(24px, 3.5vw, 42px);
+  font-weight: 400; font-style: italic;
+  line-height: 1.35; color: var(--cream);
+  text-align: center; max-width: 900px; margin: 0 auto;
+}
+.quote-author {
+  font-family: var(--font-mono);
+  font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--smoke); text-align: center; margin-top: 20px;
+}
+
+/* CTA block */
+.cta-block {
+  background: linear-gradient(135deg, var(--navy2) 0%, var(--navy3) 100%);
+  border: 1px solid var(--line);
+  padding: 48px 56px; display: flex;
+  align-items: center; justify-content: space-between;
+  gap: 40px; flex-wrap: wrap;
+}
+.cta-block-text {}
+.cta-block-title {
+  font-family: var(--font-display);
+  font-size: clamp(32px,4vw,52px);
+  font-weight: 700; line-height: 1.05; margin-bottom: 12px;
+}
+.cta-block-sub { font-size: 17px; color: var(--smoke2); max-width: 520px; }
+
+/* ═══════════════════════════════════════════════════════════
+   PAGE 2 — SERVICES
+═══════════════════════════════════════════════════════════ */
+.page-hero {
+  padding: 56px 0 48px;
+  border-bottom: 1px solid var(--line);
+}
+.tier-card {
+  background: var(--white);
+  border: 1px solid rgba(10,22,40,0.10);
+  box-shadow: 0 2px 20px rgba(10,22,40,0.06);
+  position: relative; overflow: hidden;
+  transition: all 0.25s;
+}
+.tier-card:hover {
+  border-color: rgba(201,168,76,0.45);
+  box-shadow: 0 6px 32px rgba(10,22,40,0.10);
+}
+.tier-header {
+  padding: 36px 36px 28px;
+  border-bottom: 1px solid rgba(10,22,40,0.08);
+  background: var(--white);
+}
+.tier-body { padding: 28px 36px 36px; background: var(--white); }
+.tier-num {
+  font-family: var(--font-display);
+  font-size: 56px; font-weight: 700;
+  color: rgba(10,22,40,0.07); line-height: 1;
+  position: absolute; right: 28px; top: 20px;
+}
+.tier-name {
+  font-family: var(--font-mono);
+  font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--red); margin-bottom: 10px;
+}
+.tier-title {
+  font-family: var(--font-display);
+  font-size: 32px; font-weight: 700;
+  color: var(--navy);
+}
+.tier-price {
+  font-family: var(--font-display);
+  font-size: 22px; font-weight: 600;
+  color: var(--navy); margin-top: 8px;
+}
+.tier-feature {
+  display: flex; align-items: flex-start; gap: 10px;
+  padding: 10px 0; border-bottom: 1px solid rgba(10,22,40,0.07);
+  font-size: 15px; color: var(--navy4);
+}
+.tier-feature:last-child { border-bottom: none; }
+.tier-feature-check { color: var(--gold); flex-shrink: 0; font-size: 13px; }
+
+.package-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 20px; margin-top: 20px; }
+.package-card {
+  padding: 28px; border: 1px solid rgba(10,22,40,0.10); background: var(--cream);
+  background: rgba(255,255,255,0.02);
+  transition: all 0.22s; position: relative;
+}
+.package-card:hover { border-color: rgba(201,168,76,0.25); }
+.package-icon { font-size: 24px; margin-bottom: 12px; }
+.package-name {
+  font-family: var(--font-display);
+  font-size: 20px; font-weight: 600; margin-bottom: 8px;
+  color: var(--navy);
+}
+.package-price {
+  font-family: var(--font-mono); font-size: 13px;
+  letter-spacing: 0.1em; color: var(--navy4); margin-bottom: 12px;
+}
+.package-desc { font-size: 15px; color: var(--smoke2); line-height: 1.55; }
+
+/* ═══════════════════════════════════════════════════════════
+   PAGE 3 — DIAGNOSTIC
+═══════════════════════════════════════════════════════════ */
+.diag-hero {
+  background: linear-gradient(160deg, var(--navy2) 0%, var(--navy) 60%);
+  border-bottom: 1px solid var(--line);
+  padding: 56px 0 48px;
+}
+.diag-grid {
+  display: grid; grid-template-columns: 1fr 400px; gap: 64px; align-items: start;
+}
+.diag-step {
+  display: flex; gap: 24px; padding: 28px 0;
+  border-bottom: 1px solid var(--line2);
+}
+.diag-step:last-child { border-bottom: none; }
+.diag-step-num {
+  width: 40px; height: 40px; border-radius: 50%;
+  background: var(--navy3); border: 1.5px solid var(--gold);
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-display); font-size: 16px; font-weight: 700;
+  color: var(--gold); flex-shrink: 0;
+}
+.diag-step-title {
+  font-family: var(--font-display);
+  font-size: 22px; font-weight: 600; margin-bottom: 6px;
+}
+.diag-step-body { font-size: 16px; color: var(--cream2); line-height: 1.6; }
+
+.diag-panel {
+  background: var(--cream); color: var(--navy);
+  padding: 40px; position: sticky; top: 100px;
+}
+.diag-panel-title {
+  font-family: var(--font-display);
+  font-size: 28px; font-weight: 700; margin-bottom: 20px;
+  color: var(--navy);
+}
+.diag-panel-price {
+  font-family: var(--font-display);
+  font-size: 64px; font-weight: 700;
+  color: var(--navy); line-height: 1;
+}
+.diag-panel-note {
+  font-family: var(--font-mono);
+  font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--navy4); margin-bottom: 28px;
+}
+.diag-include {
+  font-size: 15px; color: var(--navy);
+  padding: 12px 0; border-bottom: 1px solid rgba(10,22,40,0.12);
+  display: flex; gap: 10px; align-items: flex-start;
+}
+.diag-include:last-child { border-bottom: none; }
+.diag-include-icon { color: var(--red); flex-shrink: 0; }
+.diag-book-btn {
+  display: block; width: 100%; margin-top: 24px;
+  font-family: var(--font-mono); font-size: 14px;
+  font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase;
+  background: var(--navy); color: var(--cream);
+  padding: 18px; text-align: center;
+  transition: all 0.22s; border: 2px solid var(--navy);
+}
+.diag-book-btn:hover { background: var(--navy2); }
+
+/* ═══════════════════════════════════════════════════════════
+   PAGE 4 — ABOUT
+═══════════════════════════════════════════════════════════ */
+.about-hero {
+  display: grid; grid-template-columns: 1fr 340px;
+  gap: 64px; align-items: start; padding: 48px 0 40px;
+}
+.cred-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px;
+  margin-top: 4px;
+}
+.cred-badge {
+  background: var(--navy3);
+  border: 1px solid rgba(201,168,76,0.15);
+  padding: 28px 20px 24px;
+  text-align: center;
+  position: relative; overflow: hidden;
+  transition: all 0.3s;
+}
+.cred-badge::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; height: 2px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  opacity: 0; transition: opacity 0.3s;
+}
+.cred-badge::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 0%, rgba(201,168,76,0.06) 0%, transparent 70%);
+  opacity: 0; transition: opacity 0.3s;
+}
+.cred-badge:hover { border-color: rgba(201,168,76,0.4); background: var(--navy4); }
+.cred-badge:hover::before { opacity: 1; }
+.cred-badge:hover::after { opacity: 1; }
+.cred-badge-icon {
+  font-size: 22px; margin-bottom: 14px; opacity: 0.85;
+  display: block;
+}
+.cred-badge-name {
+  font-family: var(--font-display);
+  font-size: 22px; font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--cream); margin-bottom: 6px;
+  line-height: 1;
+}
+.cred-badge-type {
+  font-family: var(--font-mono);
+  font-size: 9px; font-weight: 700;
+  letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 10px;
+  display: block;
+}
+.cred-badge-full {
+  font-size: 13px; color: var(--smoke2);
+  line-height: 1.5;
+  border-top: 1px solid rgba(201,168,76,0.12);
+  padding-top: 10px; margin-top: 4px;
+}
+
+.timeline-item {
+  display: grid; grid-template-columns: 120px 1fr;
+  gap: 24px; padding: 28px 0;
+  border-bottom: 1px solid var(--line2);
+  position: relative;
+}
+.timeline-item:last-child { border-bottom: none; }
+.timeline-year {
+  font-family: var(--font-display);
+  font-size: 26px; font-weight: 700; color: var(--gold2);
+  padding-top: 2px;
+}
+.timeline-org {
+  font-family: var(--font-mono); font-size: 12px;
+  letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--smoke2); margin-bottom: 6px;
+}
+.timeline-role {
+  font-family: var(--font-display);
+  font-size: 22px; font-weight: 600; margin-bottom: 8px;
+}
+.timeline-body { font-size: 16px; color: var(--cream2); line-height: 1.6; }
+
+.award-row {
+  display: flex; align-items: center; gap: 16px;
+  padding: 16px 0; border-bottom: 1px solid var(--line2);
+}
+.award-icon { font-size: 20px; flex-shrink: 0; }
+.award-text { font-size: 16px; color: var(--cream2); }
+.award-text strong { color: var(--white); font-weight: 600; }
+
+/* ═══════════════════════════════════════════════════════════
+   PAGE 5 — CASE STUDIES
+═══════════════════════════════════════════════════════════ */
+.case-card {
+  background: var(--white);
+  border: 1px solid rgba(10,22,40,0.10);
+  box-shadow: 0 2px 20px rgba(10,22,40,0.06);
+  padding: 48px; transition: all 0.25s;
+  position: relative; overflow: hidden;
+  display: grid; grid-template-columns: 1fr auto; gap: 40px; align-items: start;
+}
+.case-card:hover {
+  border-color: rgba(201,168,76,0.45);
+  box-shadow: 0 6px 32px rgba(10,22,40,0.10);
+}
+.case-card::before {
+  content: ''; position: absolute;
+  left: 0; top: 0; bottom: 0; width: 3px;
+  background: var(--gold);
+}
+.case-sector {
+  font-family: var(--font-mono); font-size: 12px;
+  letter-spacing: 0.16em; text-transform: uppercase;
+  color: var(--red); margin-bottom: 10px;
+}
+.case-title {
+  font-family: var(--font-display);
+  font-size: 30px; font-weight: 600; margin-bottom: 16px;
+  color: var(--navy);
+}
+.case-problem { font-size: 16px; color: var(--navy4); margin-bottom: 20px; line-height: 1.65; }
+.case-result-label {
+  font-family: var(--font-mono); font-size: 12px;
+  letter-spacing: 0.16em; text-transform: uppercase; color: var(--smoke2); margin-bottom: 6px;
+}
+.case-result-num {
+  font-family: var(--font-display);
+  font-size: 48px; font-weight: 700; color: var(--navy); line-height: 1;
+}
+.case-result-detail { font-size: 14px; color: var(--navy4); margin-top: 4px; }
+
+.coming-soon {
+  background: var(--white);
+  border: 1px dashed rgba(201,168,76,0.4);
+  box-shadow: 0 2px 16px rgba(10,22,40,0.05);
+  padding: 48px; text-align: center;
+}
+.coming-soon-title {
+  font-family: var(--font-display);
+  font-size: 28px; font-weight: 600;
+  color: var(--navy); margin-bottom: 12px;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   PAGE 6 — INSIGHTS
+═══════════════════════════════════════════════════════════ */
+.article-card {
+  display: grid; grid-template-columns: 1fr;
+  border: 1px solid rgba(10,22,40,0.10);
+  box-shadow: 0 2px 16px rgba(10,22,40,0.05);
+  transition: all 0.22s; cursor: pointer;
+  background: var(--white);
+}
+.article-card:hover {
+  border-color: rgba(201,168,76,0.45);
+  box-shadow: 0 6px 28px rgba(10,22,40,0.10);
+  transform: translateY(-2px);
+}
+.article-card-img {
+  height: 200px; background: var(--navy2);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 48px; border-bottom: 1px solid rgba(10,22,40,0.08);
+}
+.article-card-body { padding: 28px; background: var(--white); }
+.article-date {
+  font-family: var(--font-mono); font-size: 12px;
+  letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--smoke2); margin-bottom: 10px;
+}
+.article-title {
+  font-family: var(--font-display);
+  font-size: 24px; font-weight: 600;
+  line-height: 1.25; margin-bottom: 12px;
+  color: var(--navy);
+}
+.article-excerpt { font-size: 15px; color: var(--navy4); line-height: 1.6; }
+.article-read {
+  display: inline-flex; align-items: center; gap: 8px;
+  margin-top: 16px; font-family: var(--font-mono);
+  font-size: 13px; letter-spacing: 0.14em;
+  text-transform: uppercase; color: var(--gold);
+}
+
+.insight-stat {
+  padding: 32px; border: 1px solid rgba(10,22,40,0.10);
+  text-align: center; background: var(--white);
+  box-shadow: 0 2px 16px rgba(10,22,40,0.05);
+}
+.insight-stat-num {
+  font-family: var(--font-display);
+  font-size: 56px; font-weight: 700;
+  color: var(--navy); line-height: 1; margin-bottom: 8px;
+}
+.insight-stat-label {
+  font-family: var(--font-mono); font-size: 12px;
+  letter-spacing: 0.12em; text-transform: uppercase; color: var(--navy4);
+  line-height: 1.4;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   PAGE 7 — CONTACT
+═══════════════════════════════════════════════════════════ */
+.contact-grid {
+  display: grid; grid-template-columns: 1fr 480px;
+  gap: 64px; align-items: start; padding: 56px 0;
+}
+.contact-info-item {
+  display: flex; gap: 16px; padding: 20px 0;
+  border-bottom: 1px solid var(--line2);
+}
+.contact-info-item:last-child { border-bottom: none; }
+.contact-info-icon { font-size: 18px; flex-shrink: 0; padding-top: 2px; }
+.contact-info-label {
+  font-family: var(--font-mono); font-size: 12px;
+  letter-spacing: 0.16em; text-transform: uppercase;
+  color: var(--smoke2); margin-bottom: 4px;
+}
+.contact-info-value { font-size: 17px; color: var(--cream); }
+
+.form-panel {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid var(--line); padding: 48px;
+}
+.form-title {
+  font-family: var(--font-display);
+  font-size: 32px; font-weight: 700; margin-bottom: 28px;
+}
+.form-group { margin-bottom: 20px; }
+.form-label {
+  display: block; font-family: var(--font-mono);
+  font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase;
+  color: var(--cream2); margin-bottom: 8px;
+}
+.form-input, .form-select, .form-textarea {
+  width: 100%; background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(201,168,76,0.2); color: var(--cream);
+  padding: 16px 18px; font-family: var(--font-body);
+  font-size: 16px; font-weight: 300;
+  transition: border-color 0.2s; outline: none;
+}
+.form-input:focus, .form-select:focus, .form-textarea:focus {
+  border-color: var(--gold);
+}
+.form-select { cursor: pointer; }
+.form-select option { background: var(--navy2); }
+.form-textarea { resize: vertical; min-height: 120px; }
+.form-submit {
+  width: 100%; font-family: var(--font-mono);
+  font-size: 14px; font-weight: 700;
+  letter-spacing: 0.18em; text-transform: uppercase;
+  background: var(--gold); color: var(--navy);
+  padding: 20px; transition: all 0.25s;
+  border: 1.5px solid var(--gold); cursor: pointer;
+}
+.form-submit:hover { background: var(--gold2); }
+.form-note {
+  font-size: 14px; color: var(--smoke2);
+  text-align: center; margin-top: 12px; line-height: 1.5;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   FOOTER
+═══════════════════════════════════════════════════════════ */
+footer {
+  background: var(--navy2);
+  border-top: 1px solid var(--line);
+  padding: 40px 0 24px;
+  position: relative; z-index: 1;
+}
+.footer-inner {
+  max-width: 100%; margin: 0 auto; padding: 0 48px;
+}
+.footer-top {
+  display: grid; grid-template-columns: 280px 1fr 1fr 1fr;
+  gap: 48px; margin-bottom: 48px;
+}
+.footer-brand {
+  font-family: var(--font-display);
+  font-size: 28px; font-weight: 700; margin-bottom: 4px;
+  line-height: 1.1;
+}
+.footer-brand span { color: var(--gold); }
+.footer-brand-subtitle {
+  font-family: var(--font-mono);
+  font-size: 13px; color: var(--gold2);
+  letter-spacing: 0.1em; margin-bottom: 12px;
+}
+.footer-tagline { font-size: 15px; color: var(--smoke2); line-height: 1.6; }
+.footer-col-title {
+  font-family: var(--font-mono); font-size: 12px;
+  letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--cream2); margin-bottom: 16px;
+}
+.footer-link {
+  display: block; font-size: 16px; color: var(--cream2);
+  padding: 6px 0; transition: color 0.2s; cursor: pointer;
+}
+.footer-link:hover { color: var(--gold); }
+.footer-bottom {
+  display: flex; justify-content: space-between; align-items: center;
+  padding-top: 28px; border-top: 1px solid var(--line2);
+  flex-wrap: wrap; gap: 12px;
+}
+.footer-copy {
+  font-family: var(--font-mono); font-size: 12px;
+  letter-spacing: 0.1em; text-transform: uppercase; color: var(--cream2);
+}
+.footer-creds { display: flex; gap: 10px; flex-wrap: wrap; }
+.footer-cred {
+  font-family: var(--font-mono); font-size: 11px;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  padding: 5px 12px; border: 1px solid rgba(201,168,76,0.2); color: var(--cream2);
+}
+
+/* ═══════════════════════════════════════════════════════════
+   RESPONSIVE
+═══════════════════════════════════════════════════════════ */
+@media (max-width: 1024px) {
+  .hero-content { grid-template-columns: 1fr; }
+  .hero-panel { display: none; }
+  .about-hero { grid-template-columns: 1fr; }
+  .contact-grid { grid-template-columns: 1fr; }
+  .diag-grid { grid-template-columns: 1fr; }
+  .diag-panel { position: static; }
+  .footer-top { grid-template-columns: 1fr 1fr; }
+  .grid-3 { grid-template-columns: 1fr 1fr; }
+  .package-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 768px) {
+  .container { padding: 0 20px; }
+  .container-sm { padding: 0 20px; }
+  .section { padding: 64px 0; }
+  .nav-links, .nav-cta { display: none; }
+  .nav-hamburger { display: flex; }
+  .hero-content { padding: 0 24px; }
+  .hero-proof { flex-wrap: wrap; gap: 24px; }
+  .problem-grid { grid-template-columns: 1fr; }
+  .process-steps { grid-template-columns: 1fr 1fr; }
+  .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+  .package-grid { grid-template-columns: 1fr; }
+  .cred-grid { grid-template-columns: 1fr 1fr; }
+  .timeline-item { grid-template-columns: 80px 1fr; }
+  .case-card { grid-template-columns: 1fr; }
+  .footer-top { grid-template-columns: 1fr; }
+  .cta-block { padding: 40px 24px; }
+}
+@media (max-width: 480px) {
+  .h1 { font-size: 42px; }
+  .process-steps { grid-template-columns: 1fr; }
+  .hero-actions { flex-direction: column; }
+  .process-steps::before { display: none; }
+}
+
+/* Scroll reveal */
+.reveal { opacity: 0; transform: translateY(24px); transition: all 0.6s ease; }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+.reveal-delay-1 { transition-delay: 0.1s; }
+.reveal-delay-2 { transition-delay: 0.2s; }
+.reveal-delay-3 { transition-delay: 0.3s; }
+.reveal-delay-4 { transition-delay: 0.4s; }
+
+/* ═══════════════════════════════════════════════════════════
+   LIGHT SECTIONS (McKinsey-inspired alternating bands)
+═══════════════════════════════════════════════════════════ */
+.section-light {
+  background: var(--cream);
+  color: var(--navy);
+  padding: 72px 0;
+}
+.section-light .eyebrow { color: var(--red); }
+.section-light .h2 { color: var(--navy); }
+.section-light .h3 { color: var(--navy); }
+.section-light .lead { color: var(--navy4); }
+.section-light .body-sm { color: var(--navy4); }
+.section-light .gold-line::before { background: var(--red); }
+.section-light-card {
+  background: var(--white);
+  border: 1px solid rgba(10,22,40,0.1);
+  padding: 36px;
+  transition: all 0.25s;
+  position: relative;
+}
+.section-light-card:hover { box-shadow: 0 8px 32px rgba(10,22,40,0.08); border-color: rgba(10,22,40,0.2); }
+.section-light-card .eyebrow { color: var(--red); }
+.section-light-stat {
+  font-family: var(--font-display);
+  font-size: 72px; font-weight: 700;
+  color: var(--navy); line-height: 1;
+  letter-spacing: -0.03em;
+}
+.section-light-stat-label {
+  font-family: var(--font-mono);
+  font-size: 13px; letter-spacing: 0.14em;
+  text-transform: uppercase; color: var(--navy4);
+  margin-top: 8px; line-height: 1.4;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   TRUST STRIP
+═══════════════════════════════════════════════════════════ */
+.trust-strip {
+  background: var(--white);
+  border-top: 1px solid rgba(10,22,40,0.08);
+  border-bottom: 1px solid rgba(10,22,40,0.08);
+  padding: 32px 0;
+}
+.trust-strip-label {
+  font-family: var(--font-mono);
+  font-size: 10px; letter-spacing: 0.22em;
+  text-transform: uppercase; color: var(--smoke2);
+  margin-right: 40px; flex-shrink: 0;
+}
+.trust-strip-inner {
+  display: flex; align-items: center;
+  gap: 0; flex-wrap: wrap;
+}
+.trust-badge {
+  display: flex; align-items: center;
+  padding: 10px 28px;
+  border-right: 1px solid rgba(10,22,40,0.1);
+}
+.trust-badge:last-child { border-right: none; }
+.trust-badge-name {
+  font-family: var(--font-mono);
+  font-size: 13px; font-weight: 700;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--navy); line-height: 1;
+}
+.trust-badge-sub {
+  font-size: 12px; color: var(--navy4);
+  margin-top: 3px; line-height: 1.3;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   IMPROVED ARTICLE CARDS (no emoji thumbs)
+═══════════════════════════════════════════════════════════ */
+.article-card-header {
+  height: 160px;
+  display: flex; align-items: flex-end;
+  padding: 20px 24px;
+  position: relative; overflow: hidden;
+}
+.article-card-header-category {
+  font-family: var(--font-mono);
+  font-size: 9px; font-weight: 700;
+  letter-spacing: 0.22em; text-transform: uppercase;
+  color: rgba(255,255,255,0.7);
+  position: relative; z-index: 1;
+}
+.article-card-header::after {
+  content: ''; position: absolute;
+  inset: 0; background: rgba(0,0,0,0.25);
+}
+
+/* ═══════════════════════════════════════════════════════════
+   FEATURED CASE STUDY STRIP (homepage)
+═══════════════════════════════════════════════════════════ */
+.featured-case {
+  background: var(--white);
+  border: 1px solid rgba(10,22,40,0.12);
+  box-shadow: 0 4px 32px rgba(10,22,40,0.08);
+  padding: 56px;
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 64px; align-items: center;
+}
+.featured-case-label {
+  font-family: var(--font-mono);
+  font-size: 11px; letter-spacing: 0.2em;
+  text-transform: uppercase; color: var(--red);
+  margin-bottom: 16px;
+}
+.featured-case-title {
+  font-family: var(--font-display);
+  font-size: clamp(28px, 3.5vw, 44px);
+  font-weight: 700; line-height: 1.1;
+  margin-bottom: 16px;
+  color: var(--navy);
+}
+.featured-case-body {
+  font-size: 17px; color: var(--navy4);
+  line-height: 1.7; margin-bottom: 28px;
+}
+.featured-case-metrics {
+  display: flex; gap: 40px; flex-wrap: wrap;
+  padding-top: 28px;
+  border-top: 1px solid rgba(10,22,40,0.1);
+}
+.featured-case-metric-num {
+  font-family: var(--font-display);
+  font-size: 52px; font-weight: 700;
+  color: var(--navy); line-height: 1;
+}
+.featured-case-metric-label {
+  font-family: var(--font-mono);
+  font-size: 11px; letter-spacing: 0.14em;
+  text-transform: uppercase; color: var(--smoke2);
+  margin-top: 6px;
+}
+@media (max-width: 768px) {
+  .featured-case { grid-template-columns: 1fr; padding: 32px 24px; }
+  .trust-strip-inner { gap: 0; }
+  .trust-badge { padding: 8px 16px; }
+}
+</style>
+<style>@media (min-width:1025px) and (max-width:1260px){.nav-inner{padding:0 24px;gap:24px}.nav-links{gap:18px}.nav-links a{letter-spacing:0.12em}}@media (min-width:1025px) and (max-width:1100px){.nav-links{gap:12px}.nav-inner{gap:16px}.nav-cta{padding:10px 14px}}</style>
+<link rel="canonical" href="https://www.pulse-advisory.co.uk/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pulse Advisory">
+<meta property="og:title" content="Pulse Advisory | Supply Chain Consultancy, Nottingham">
+<meta property="og:description" content="Senior supply chain consultancy for UK mid-market manufacturers and logistics operators. Diagnostic-led, fixed price, verified results.">
+<meta property="og:url" content="https://www.pulse-advisory.co.uk/">
+<meta property="og:image" content="https://www.pulse-advisory.co.uk/images/og/og-pulse.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pulse Advisory | Supply Chain Consultancy, Nottingham">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.pulse-advisory.co.uk/images/og/og-pulse.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://www.pulse-advisory.co.uk/#organization",
+      "name": "Pulse Advisory",
+      "url": "https://www.pulse-advisory.co.uk/",
+      "description": "Diagnostic-led, fixed-price supply chain consultancy for UK mid-market manufacturers and logistics operators.",
+      "telephone": "+44 7300 413425",
+      "email": "muiz@pulse-advisory.co.uk",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Nottingham",
+        "addressCountry": "GB"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Nottingham"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "East Midlands"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        }
+      ],
+      "founder": {
+        "@id": "https://www.pulse-advisory.co.uk/#founder"
+      },
+      "knowsAbout": [
+        "Supply chain diagnostics",
+        "Inventory and working capital",
+        "OTIF delivery performance",
+        "Sales and operations planning",
+        "Warehouse efficiency",
+        "Procurement governance"
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/muizabbas/"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.pulse-advisory.co.uk/#founder",
+      "name": "Muiz Abbas Elsheikh",
+      "jobTitle": "Founder",
+      "url": "https://www.pulse-advisory.co.uk/about",
+      "worksFor": {
+        "@id": "https://www.pulse-advisory.co.uk/#organization"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/muizabbas/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.pulse-advisory.co.uk/#website",
+      "url": "https://www.pulse-advisory.co.uk/",
+      "name": "Pulse Advisory",
+      "publisher": {
+        "@id": "https://www.pulse-advisory.co.uk/#organization"
+      },
+      "inLanguage": "en-GB"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<div class="grain"></div>
+<div class="grid-bg"></div>
+
+<!-- ═══════════════════════════════════════════════════════
+     NAVIGATION
+═══════════════════════════════════════════════════════════ -->
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo" onclick="showPage('home')" style="cursor:pointer">
+      <div>Pulse <span>Advisory</span></div>
+      <div class="nav-logo-subtitle">Muiz Abbas Elsheikh</div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#" onclick="showPage('home')" data-page="home">Home</a></li>
+      <li><a href="/services" data-page="services">Services</a></li>
+      <li><a href="/about" data-page="about">About</a></li>
+      <li><a href="/results" data-page="cases">Results</a></li>
+      <li><a href="/insights" data-page="insights">Insights</a></li>
+      <li><a href="/scorecards">Scorecards</a></li>
+      <li><a href="/contact" data-page="contact">Contact</a></li>
+    </ul>
+    <button class="nav-cta" onclick="showPage('diagnostic')">Free Diagnostic</button>
+    <button class="nav-hamburger" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#" onclick="showPage('home');toggleMenu()">Home</a>
+    <a href="/services">Services</a>
+    <a href="#" onclick="showPage('diagnostic');toggleMenu()">Free Diagnostic</a>
+    <a href="/about">About</a>
+    <a href="/results">Results</a>
+    <a href="/insights">Insights</a>
+    <a href="/scorecards">Scorecards</a>
+    <a href="/contact">Contact</a>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════════════════
+     PAGE: HOME
+═══════════════════════════════════════════════════════════ -->
+<div class="page active" id="page-home">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <div>
+        <div class="hero-overline">Senior Supply Chain Consultancy · UK Mid-Market</div>
+        <h1 class="hero-title">
+          Your supply chain<br>
+          is costing you<br>
+          <em>more than you know.</em>
+        </h1>
+        <p class="hero-body">We diagnose exactly what it is costing, put a £ number on it, and deliver a fixed-price programme to recover it. No vague recommendations. No open-ended fees. Verified results, jointly signed.</p>
+        <div class="hero-actions">
+          <button class="btn-primary" onclick="showPage('diagnostic')">Book Free 30-Min Diagnostic Call →</button>
+          <a href="/services" class="btn-outline">See How It Works</a>
+        </div>
+        <div class="hero-proof">
+          <div class="hero-proof-item">
+            <div class="hero-proof-num">25–35%</div>
+            <div class="hero-proof-lbl">Efficiency gains<br>delivered</div>
+          </div>
+          <div class="hero-proof-item">
+            <div class="hero-proof-num">$400M+</div>
+            <div class="hero-proof-lbl">Assets under<br>management</div>
+          </div>
+          <div class="hero-proof-item">
+            <div class="hero-proof-num">20+</div>
+            <div class="hero-proof-lbl">Years international<br>operations</div>
+          </div>
+          <div class="hero-proof-item">
+            <div class="hero-proof-num">99.5%</div>
+            <div class="hero-proof-lbl">Inventory accuracy<br>achieved</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-panel">
+        <div class="hero-panel-title">Recognise any of these?</div>
+        <div class="hero-pain-item">
+          <span class="hero-pain-icon">▲</span>
+          Stock levels rising but availability getting worse: cash tied up, orders still late
+        </div>
+        <div class="hero-pain-item">
+          <span class="hero-pain-icon">▲</span>
+          Procurement team buying on instinct and relationships, not data and contracts
+        </div>
+        <div class="hero-pain-item">
+          <span class="hero-pain-icon">▲</span>
+          No S&OP process: demand surprises drive emergency freight every month
+        </div>
+        <div class="hero-pain-item">
+          <span class="hero-pain-icon">▲</span>
+          Customer penalties arriving regularly, with OTIF below 93%
+        </div>
+        <div class="hero-pain-item">
+          <span class="hero-pain-icon">▲</span>
+          MD knows something is wrong but cannot put a £ figure on it
+        </div>
+        <div class="hero-panel-cta" onclick="showPage('diagnostic')">
+          We can put a number on it →
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust / Credential Strip -->
+  <div class="trust-strip">
+    <div class="container">
+      <div class="trust-strip-inner">
+        <div class="trust-badge">
+          <div>
+            <div class="trust-badge-name">Harvard</div>
+            <div class="trust-badge-sub">Business School Executive Education</div>
+          </div>
+        </div>
+        <div class="trust-badge">
+          <div>
+            <div class="trust-badge-name">MIT</div>
+            <div class="trust-badge-sub">Executive Education</div>
+          </div>
+        </div>
+        <div class="trust-badge">
+          <div>
+            <div class="trust-badge-name">Oxford Saïd</div>
+            <div class="trust-badge-sub">Business School</div>
+          </div>
+        </div>
+        <div class="trust-badge">
+          <div>
+            <div class="trust-badge-name">CPSM</div>
+            <div class="trust-badge-sub">Exam Prep Curriculum</div>
+          </div>
+        </div>
+        <div class="trust-badge">
+          <div>
+            <div class="trust-badge-name">World Bank</div>
+            <div class="trust-badge-sub">Programme Delivery</div>
+          </div>
+        </div>
+        <div class="trust-badge">
+          <div>
+            <div class="trust-badge-name">US Dept of State</div>
+            <div class="trust-badge-sub">Meritorious Honour Award</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Problem section — LIGHT BAND -->
+  <section class="section-light">
+    <div class="container">
+      <div class="eyebrow">The Reality for UK Mid-Market Manufacturers</div>
+      <h2 class="h2" style="max-width:640px;margin-bottom:20px">Most supply chain problems are invisible until they become expensive</h2>
+      <p class="lead" style="max-width:580px;margin-bottom:56px">UK manufacturing sector benchmarks tell a clear story about where money is being lost silently.</p>
+      <div class="grid-3">
+        <div class="section-light-card reveal">
+          <div class="eyebrow" style="font-size:10px;margin-bottom:12px">Inventory</div>
+          <div class="section-light-stat">£35K</div>
+          <div class="section-light-stat-label">Typical excess stock cost for a £500K inventory business</div>
+          <div style="height:1px;background:rgba(10,22,40,0.1);margin:20px 0"></div>
+          <p style="font-size:14px;color:var(--navy4);line-height:1.65">The average UK manufacturer holds 20% excess stock — working capital earning nothing, deteriorating, and obscuring real demand.</p>
+        </div>
+        <div class="section-light-card reveal reveal-delay-1">
+          <div class="eyebrow" style="font-size:10px;margin-bottom:12px">Procurement</div>
+          <div class="section-light-stat">£22K</div>
+          <div class="section-light-stat-label">Annual spot-purchase premium on a typical £180K spend base</div>
+          <div style="height:1px;background:rgba(10,22,40,0.1);margin:20px 0"></div>
+          <p style="font-size:14px;color:var(--navy4);line-height:1.65">42% of UK SME procurement spend is reactive and spot-based — at a 12% average premium versus a negotiated frame agreement.</p>
+        </div>
+        <div class="section-light-card reveal reveal-delay-2">
+          <div class="eyebrow" style="font-size:10px;margin-bottom:12px">Planning</div>
+          <div class="section-light-stat">68%</div>
+          <div class="section-light-stat-label">Average UK forecast accuracy; sector median is 75%</div>
+          <div style="height:1px;background:rgba(10,22,40,0.1);margin:20px 0"></div>
+          <p style="font-size:14px;color:var(--navy4);line-height:1.65">34% of UK manufacturers have no formal S&OP process. Poor forecasting drives emergency freight and customer penalties monthly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="section">
+    <div class="container">
+      <div class="gold-line">
+        <div class="eyebrow" style="margin:0">How It Works</div>
+      </div>
+      <h2 class="h2 reveal" style="max-width:540px;margin-bottom:16px">Four steps from diagnosis to verified savings</h2>
+      <p class="lead reveal reveal-delay-1" style="max-width:560px;margin-bottom:0">Every engagement follows the same disciplined sequence. No surprises. No scope creep. A signed number at the end.</p>
+
+      <div class="process-steps" style="margin-top:64px">
+        <div class="process-step reveal">
+          <div class="process-num">1</div>
+          <div class="process-step-title">Free Discovery Call</div>
+          <div class="process-step-body">30 minutes. We listen, diagnose your highest-priority problem, and tell you what we think it is costing. No obligation.</div>
+        </div>
+        <div class="process-step reveal reveal-delay-1">
+          <div class="process-num">2</div>
+          <div class="process-step-title">Tier 1 Diagnostic</div>
+          <div class="process-step-body">2–5 days on-site. Full 15-dimension supply chain assessment. Written report with benchmarked RAG scores and a £ savings estimate.</div>
+        </div>
+        <div class="process-step reveal reveal-delay-2">
+          <div class="process-num">3</div>
+          <div class="process-step-title">Tier 2 Programme</div>
+          <div class="process-step-body">4–16 weeks fixed-price delivery. SOPs, processes, training, and systems: all delivered in editable format. Yours permanently.</div>
+        </div>
+        <div class="process-step reveal reveal-delay-3">
+          <div class="process-num">4</div>
+          <div class="process-step-title">Verified Sign-Off</div>
+          <div class="process-step-body">We measure every KPI from Day 0. At programme close, we jointly sign a verified savings document. A number you can take to your board.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quote -->
+  <div class="quote-strip">
+    <div class="container">
+      <div class="quote-text">"We built and managed Sudan's largest telecom warehouse — $25M facility, 99.5% inventory accuracy achieved from a 30% error rate baseline — by applying the same systematic methodology we now bring to UK manufacturers."</div>
+      <div class="quote-author">Muiz Abbas Elsheikh — Operations & Supply Chain Director, Pulse Advisory</div>
+    </div>
+  </div>
+
+  <!-- Why Pulse Advisory -->
+  <section class="section">
+    <div class="container">
+      <div class="gold-line">
+        <div class="eyebrow" style="margin:0">Why Pulse Advisory</div>
+      </div>
+      <div class="grid-3" style="margin-top:48px">
+        <div class="card reveal">
+          <div class="eyebrow" style="margin-bottom:12px">Fixed Price</div>
+          <div class="h4" style="margin-bottom:12px">No cost overruns. Ever.</div>
+          <p class="body-sm">You know the investment before we start. We absorb scope risk, not you. If it takes us longer, that is our problem.</p>
+        </div>
+        <div class="card reveal reveal-delay-1">
+          <div class="eyebrow" style="margin-bottom:12px">You Own Everything</div>
+          <div class="h4" style="margin-bottom:12px">No dependency on us.</div>
+          <p class="body-sm">Every SOP, model, dashboard and framework is delivered in editable format. We build your capability, not our ongoing retainer.</p>
+        </div>
+        <div class="card reveal reveal-delay-2">
+          <div class="eyebrow" style="margin-bottom:12px">Verified Results</div>
+          <div class="h4" style="margin-bottom:12px">A number, not a feeling.</div>
+          <p class="body-sm">We baseline every KPI on Day 0 and measure against it at close. You sign off the savings figure. It is evidence, not testimony.</p>
+        </div>
+        <div class="card reveal reveal-delay-3">
+          <div class="eyebrow" style="margin-bottom:12px">Field Experience</div>
+          <div class="h4" style="margin-bottom:12px">Built in operations, not academia.</div>
+          <p class="body-sm">20+ years running warehouses, managing procurement teams and building supply chains in genuinely difficult environments. Not theoretical frameworks.</p>
+        </div>
+        <div class="card reveal reveal-delay-4">
+          <div class="eyebrow" style="margin-bottom:12px">Milestone Payments</div>
+          <div class="h4" style="margin-bottom:12px">Four tranches of 25%.</div>
+          <p class="body-sm">You never pay for work that has not been signed off. Each milestone triggers the next payment. Aligned incentives, guaranteed.</p>
+        </div>
+        <div class="card reveal">
+          <div class="eyebrow" style="margin-bottom:12px">Training Embedded</div>
+          <div class="h4" style="margin-bottom:12px">Three sessions included.</div>
+          <p class="body-sm">Team capability is part of every Tier 2 programme. We do not just redesign your processes; we make sure your people can sustain them.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Case Study — light section -->
+  <section class="section-light">
+    <div class="container">
+      <div class="eyebrow" style="color:var(--red)">Client Result</div>
+      <h2 class="h2" style="max-width:560px;margin-bottom:48px;color:var(--navy)">What the methodology delivers in practice</h2>
+      <div class="featured-case reveal">
+        <div>
+          <div class="featured-case-label">Telecommunications · Sudan · Warehouse Transformation</div>
+          <div class="featured-case-title">Zain Telecom — Sudan's Largest Telecom Warehouse</div>
+          <div class="featured-case-body">A $25M facility with a 30% inventory error rate, no formal cycle counting, and 98 staff operating without SOPs. We applied the same diagnostic-led methodology we bring to UK manufacturers today, and jointly verified every result at programme close.</div>
+          <div class="featured-case-metrics">
+            <div>
+              <div class="featured-case-metric-num">99.5%</div>
+              <div class="featured-case-metric-label">Inventory accuracy<br>from 70% baseline</div>
+            </div>
+            <div>
+              <div class="featured-case-metric-num">35%</div>
+              <div class="featured-case-metric-label">Efficiency gain<br>delivered</div>
+            </div>
+            <div>
+              <div class="featured-case-metric-num">−97%</div>
+              <div class="featured-case-metric-label">Error rate<br>reduction</div>
+            </div>
+          </div>
+          <div style="margin-top:32px">
+            <a href="/results" class="btn-primary">See All Results →</a>
+          </div>
+        </div>
+        <div style="background:var(--navy);padding:40px;color:var(--cream);border-left:4px solid var(--gold)">
+          <div style="font-family:var(--font-mono);font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);margin-bottom:20px">How It Was Verified</div>
+          <div style="font-family:var(--font-display);font-size:19px;font-style:italic;line-height:1.55;color:var(--cream);margin-bottom:24px">"Every KPI baselined on Day 0. Monthly tracking throughout. Both parties sign the verified savings document at programme close."</div>
+          <div style="height:1px;background:rgba(201,168,76,0.2);margin-bottom:20px"></div>
+          <div style="font-family:var(--font-mono);font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold2)">Muiz Abbas Elsheikh</div>
+          <div style="font-family:var(--font-mono);font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:var(--smoke2);margin-top:4px">Pulse Advisory</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA block -->
+  <section class="section-sm" style="background:var(--navy2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1fr auto;gap:64px;align-items:center;flex-wrap:wrap">
+        <div>
+          <div class="eyebrow" style="margin-bottom:16px">Start Here — No Cost, No Obligation</div>
+          <h2 class="h2" style="margin-bottom:16px;max-width:540px">Book a Free<br><em>30-Minute Diagnostic Call</em></h2>
+          <p style="font-size:15px;color:var(--smoke2);line-height:1.7;max-width:500px;margin-bottom:0">We identify your single highest-value supply chain problem and estimate what it is costing you — at no charge. Most MDs leave the call with a number they did not have before.</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:16px;align-items:flex-start;flex-shrink:0">
+          <div style="background:rgba(201,168,76,0.08);border:1px solid rgba(201,168,76,0.25);padding:20px 28px">
+            <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px">
+              <span style="font-size:22px">📞</span>
+              <div>
+                <div style="font-family:var(--font-mono);font-size:9px;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin-bottom:3px">Duration</div>
+                <div style="font-family:var(--font-display);font-size:20px;font-weight:700">30 Minutes</div>
+              </div>
+            </div>
+            <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px">
+              <span style="font-size:22px">£</span>
+              <div>
+                <div style="font-family:var(--font-mono);font-size:9px;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin-bottom:3px">Investment</div>
+                <div style="font-family:var(--font-display);font-size:20px;font-weight:700">£0 — Free</div>
+              </div>
+            </div>
+            <div style="display:flex;align-items:center;gap:12px">
+              <span style="font-size:22px">✓</span>
+              <div>
+                <div style="font-family:var(--font-mono);font-size:9px;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin-bottom:3px">Commitment</div>
+                <div style="font-family:var(--font-display);font-size:20px;font-weight:700">None Required</div>
+              </div>
+            </div>
+          </div>
+          <button class="btn-primary" style="width:100%;justify-content:center" onclick="showPage('diagnostic')">Book My Free Call →</button>
+          <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.12em;color:var(--smoke);text-align:center;width:100%">Respond within 1 working day</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<!-- ═══════════════════════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════════════════════════ -->
+<!-- ═══════════════════════════════════════════════════════
+     PAGE: DIAGNOSTIC
+═══════════════════════════════════════════════════════════ -->
+<div class="page" id="page-diagnostic">
+  <div class="diag-hero">
+    <div class="container">
+      <div class="eyebrow">Free 30-Minute Diagnostic Call</div>
+      <h2 class="h1" style="max-width:680px;margin-bottom:20px">We will tell you what your supply chain is costing you. <em>At no charge.</em></h2>
+      <p class="lead" style="max-width:580px">No pitch. No obligation. 30 minutes of honest diagnosis. You leave knowing your single highest-value opportunity — whether you work with us or not.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="diag-grid">
+        <div>
+          <div class="gold-line">
+            <div class="eyebrow" style="margin:0">What Happens in the Call</div>
+          </div>
+          <div class="diag-step">
+            <div class="diag-step-num">1</div>
+            <div>
+              <div class="diag-step-title">We understand your business first</div>
+              <div class="diag-step-body">Revenue size, sector, headcount, markets served. Not to qualify you, but to make sure our questions are relevant to your specific context, not a generic template.</div>
+            </div>
+          </div>
+          <div class="diag-step">
+            <div class="diag-step-num">2</div>
+            <div>
+              <div class="diag-step-title">We diagnose across five pain zones</div>
+              <div class="diag-step-body">Inventory, Procurement, Demand Planning, Warehouse Operations, Supply Chain Risk. We ask targeted questions in each area and listen for the signals that indicate where the highest-value problem sits.</div>
+            </div>
+          </div>
+          <div class="diag-step">
+            <div class="diag-step-num">3</div>
+            <div>
+              <div class="diag-step-title">We estimate the cost in your own numbers</div>
+              <div class="diag-step-body">Using your figures, we run a quick impact calculation and give you a range: "Based on what you have described, this problem is likely costing you £X–£Y per year." You can verify this against your own records.</div>
+            </div>
+          </div>
+          <div class="diag-step">
+            <div class="diag-step-num">4</div>
+            <div>
+              <div class="diag-step-title">We recommend a next step, or not</div>
+              <div class="diag-step-body">If we believe a Tier 1 diagnostic would produce a meaningful return, we say so and explain why. If we do not, we tell you that too. We do not pursue engagements that are not right.</div>
+            </div>
+          </div>
+
+          <div style="margin-top:48px">
+            <div class="gold-line">
+              <div class="eyebrow" style="margin:0">The Tier 1 Diagnostic</div>
+            </div>
+            <p class="body-sm" style="margin-bottom:24px;font-size:15px;color:var(--smoke2)">If the call identifies a clear opportunity, the logical next step is a Tier 1 Rapid Diagnostic — a 2–5 day on-site engagement that produces everything you need to make an informed investment decision.</p>
+
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:32px">
+              <div class="card" style="padding:24px">
+                <div class="eyebrow" style="font-size:9px;margin-bottom:8px">You Receive</div>
+                <div class="diag-include"><span class="diag-include-icon" style="color:var(--gold)">✦</span><span style="color:var(--smoke2)">15-dimension RAG maturity assessment workbook (editable Excel)</span></div>
+                <div class="diag-include"><span class="diag-include-icon" style="color:var(--gold)">✦</span><span style="color:var(--smoke2)">Written 10-page diagnostic report with priority ranking</span></div>
+                <div class="diag-include"><span class="diag-include-icon" style="color:var(--gold)">✦</span><span style="color:var(--smoke2)">UK sector benchmark comparison — where you sit vs peers</span></div>
+                <div class="diag-include"><span class="diag-include-icon" style="color:var(--gold)">✦</span><span style="color:var(--smoke2)">CFO-ready £ savings estimate (3 scenarios)</span></div>
+                <div class="diag-include"><span class="diag-include-icon" style="color:var(--gold)">✦</span><span style="color:var(--smoke2)">12-month improvement roadmap with prioritised actions</span></div>
+                <div class="diag-include"><span class="diag-include-icon" style="color:var(--gold)">✦</span><span style="color:var(--smoke2)">30-day Q&A access after report delivery</span></div>
+              </div>
+              <div class="card" style="padding:24px">
+                <div class="eyebrow" style="font-size:9px;margin-bottom:8px">The Protections</div>
+                <div class="diag-include"><span class="diag-include-icon" style="color:var(--gold)">✦</span><span style="color:var(--smoke2)">Fixed price — agreed before we start, not after</span></div>
+                <div class="diag-include"><span class="diag-include-icon" style="color:var(--gold)">✦</span><span style="color:var(--smoke2)">You own the diagnostic report and workbook permanently</span></div>
+                <div class="diag-include"><span class="diag-include-icon" style="color:var(--gold)">✦</span><span style="color:var(--smoke2)">No obligation to proceed to Tier 2</span></div>
+                <div class="diag-include"><span class="diag-include-icon" style="color:var(--gold)">✦</span><span style="color:var(--smoke2)">NDA signed before any data is shared</span></div>
+                <div class="diag-include"><span class="diag-include-icon" style="color:var(--gold)">✦</span><span style="color:var(--smoke2)">Results within 5 working days of site visit</span></div>
+              </div>
+            </div>
+
+            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px">
+              <div style="text-align:center;padding:24px;background:rgba(255,255,255,0.03);border:1px solid var(--line2)">
+                <div class="stat-number" style="font-size:40px">£1,500</div>
+                <div class="stat-label">Starting price<br>for the diagnostic</div>
+              </div>
+              <div style="text-align:center;padding:24px;background:rgba(255,255,255,0.03);border:1px solid var(--line2)">
+                <div class="stat-number" style="font-size:40px">2–5</div>
+                <div class="stat-label">Days on-site<br>total commitment</div>
+              </div>
+              <div style="text-align:center;padding:24px;background:rgba(255,255,255,0.03);border:1px solid var(--line2)">
+                <div class="stat-number" style="font-size:40px">5 days</div>
+                <div class="stat-label">Report delivered<br>after site visit</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Booking panel -->
+        <div class="diag-panel" style="background:var(--cream);color:var(--navy)">
+          <div class="diag-panel-title">Book Your Free Call</div>
+          <div class="diag-panel-price">£0</div>
+          <div class="diag-panel-note" style="color:var(--smoke2)">30 minutes · No obligation · No pitch</div>
+
+          <form id="diag-form" onsubmit="handleDiagForm(event)">
+            <input type="text" name="diagTrap" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0;height:0;width:0">
+            <div class="form-group">
+              <label class="form-label" style="color:var(--smoke2)">Your Name</label>
+              <input name="diagName" class="form-input" style="background:rgba(10,22,40,0.06);border-color:rgba(10,22,40,0.15);color:var(--navy)" type="text" placeholder="John Smith" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" style="color:var(--smoke2)">Company</label>
+              <input name="diagCompany" class="form-input" style="background:rgba(10,22,40,0.06);border-color:rgba(10,22,40,0.15);color:var(--navy)" type="text" placeholder="Company Ltd" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" style="color:var(--smoke2)">Email</label>
+              <input name="diagEmail" class="form-input" style="background:rgba(10,22,40,0.06);border-color:rgba(10,22,40,0.15);color:var(--navy)" type="email" placeholder="you@company.com" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" style="color:var(--smoke2)">Phone</label>
+              <input name="diagPhone" class="form-input" style="background:rgba(10,22,40,0.06);border-color:rgba(10,22,40,0.15);color:var(--navy)" type="tel" placeholder="+44 7xxx xxxxxx">
+            </div>
+            <div class="form-group">
+              <label class="form-label" style="color:var(--smoke2)">Annual Revenue (approx)</label>
+              <select name="diagRevenue" class="form-select" style="background:var(--cream);border-color:rgba(10,22,40,0.15);color:var(--navy)">
+                <option>Under £2M</option>
+                <option>£2M – £10M</option>
+                <option selected>£10M – £30M</option>
+                <option>£30M – £80M</option>
+                <option>Over £80M</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" style="color:var(--smoke2)">Biggest Supply Chain Challenge</label>
+              <select name="diagChallenge" class="form-select" style="background:var(--cream);border-color:rgba(10,22,40,0.15);color:var(--navy)">
+                <option>Inventory &amp; stock accuracy</option>
+                <option>Procurement &amp; supplier management</option>
+                <option>Demand planning &amp; forecasting</option>
+                <option>Warehouse operations &amp; cost</option>
+                <option>Customer service &amp; OTIF</option>
+                <option>Not sure — need a diagnosis</option>
+              </select>
+            </div>
+            <button type="submit" class="diag-book-btn">Request My Free Call →</button>
+            <p style="font-size:11px;color:var(--smoke2);text-align:center;margin-top:12px;line-height:1.5">You'll be taken to our calendar to pick a time. Please have the details above ready to share on the call.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand">Pulse <span>Advisory</span></div>
+        <div class="footer-brand-subtitle">Muiz Abbas Elsheikh</div>
+        <p class="footer-tagline">Senior supply chain consultancy for UK mid-market manufacturers and logistics operators. Diagnostic-led. Fixed price. Verified results.</p>
+      </div>
+      <div>
+        <div class="footer-col-title">Navigation</div>
+        <span class="footer-link" onclick="showPage('home')">Home</span>
+        <a class="footer-link" href="/services">Services</a>
+        <a class="footer-link" href="/about">About</a>
+        <a class="footer-link" href="/results">Results</a>
+        <a class="footer-link" href="/insights">Insights</a>
+        <a class="footer-link" href="/scorecards">Scorecards</a>
+        <a class="footer-link" href="/contact">Contact</a>
+        <span class="footer-link" onclick="showPage('diagnostic')">Free Diagnostic Call</span>
+      </div>
+      <div>
+        <div class="footer-col-title">Services</div>
+        <a class="footer-link" href="/services/supply-chain-diagnostic">Supply Chain Diagnostic</a>
+        <a class="footer-link" href="/services/inventory-working-capital">Inventory &amp; Working Capital</a>
+        <a class="footer-link" href="/services/otif-delivery-performance">OTIF Delivery Performance</a>
+        <a class="footer-link" href="/services/sop-planning">S&amp;OP Planning</a>
+        <a class="footer-link" href="/services/warehouse-efficiency">Warehouse Efficiency Review</a>
+        <a class="footer-link" href="/services/procurement-governance">Procurement Governance</a>
+      </div>
+      <div>
+        <div class="footer-col-title">Contact</div>
+        <div class="footer-link"><a href="mailto:muiz@pulse-advisory.co.uk">muiz@pulse-advisory.co.uk</a></div>
+        <div class="footer-link">+44 7300 413425</div>
+        <div class="footer-link">Nottingham, UK · Available UK-wide</div>
+        <div class="footer-link"><a href="/privacy">Privacy notice</a></div>
+        <div class="footer-link" style="margin-top:12px">Areas we serve: <a href="/locations/nottingham" style="text-decoration:underline">Nottingham</a> · <a href="/locations/east-midlands" style="text-decoration:underline">East Midlands</a></div>
+        <div class="footer-link" style="margin-top:16px">
+          <a href="https://www.linkedin.com/in/muizabbas/" target="_blank" style="color:var(--gold)">LinkedIn ↗</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2026 Pulse Advisory · Muiz Abbas Elsheikh · All rights reserved</div>
+      <div class="footer-creds">
+        <span class="footer-cred">Harvard Business School</span>
+        <span class="footer-cred">MIT</span>
+        <span class="footer-cred">Oxford Saïd</span>
+        <span class="footer-cred">Kellogg</span>
+        <span class="footer-cred">Michigan State</span>
+        <span class="footer-cred">CPSM Exam Prep Curriculum</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Success modal -->
+<div id="success-modal" style="display:none;position:fixed;inset:0;background:rgba(10,22,40,0.9);z-index:200;align-items:center;justify-content:center">
+  <div style="background:var(--navy2);border:1px solid var(--line);padding:56px;max-width:480px;width:90%;text-align:center;position:relative">
+    <div style="font-size:48px;margin-bottom:20px">✓</div>
+    <h3 style="font-family:var(--font-display);font-size:28px;font-weight:700;margin-bottom:12px">Message Received</h3>
+    <p style="color:var(--smoke2);margin-bottom:28px;line-height:1.6">Thank you. We will respond within one working day to confirm your call time or answer your enquiry.</p>
+    <button class="btn-primary" onclick="closeModal()" style="width:100%">Close →</button>
+  </div>
+</div>
+
+<script>
+// ── MOBILE MENU (defined early to prevent ReferenceError) ─────
+function toggleMenu() {
+  document.getElementById('mobile-menu').classList.toggle('open');
+}
+</script>
+<script>
+// ── PAGE ROUTING ─────────────────────────────────────────────
+function showPage(id) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  const target = document.getElementById('page-' + id);
+  if (target) {
+    target.classList.add('active');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+  document.querySelectorAll('.nav-links a').forEach(a => {
+    a.classList.toggle('active', a.dataset.page === id);
+  });
+  setTimeout(initReveal, 100);
+  return false;
+}
+
+// ── MOBILE MENU ──────────────────────────────────────────────
+function toggleMenu() {
+  document.getElementById('mobile-menu').classList.toggle('open');
+}
+
+// ── SCROLL REVEAL ─────────────────────────────────────────────
+function initReveal() {
+  const els = document.querySelectorAll('.page.active .reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+  els.forEach(el => observer.observe(el));
+}
+
+// ── FORMS ────────────────────────────────────────────────────
+var PA_ML_ENDPOINT = 'https://assets.mailerlite.com/jsonp/2774787/forms/203402295276209314/subscribe';
+function paCleanEmail(v) {
+  v = (v || '').replace(/^[\s<"']+|[\s>"',;:.]+$/g, '');
+  return /^[A-Za-z0-9._%+'-]+@[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}$/.test(v) ? v : '';
+}
+function paSend(fields, group) {
+  return new Promise(function (resolve) {
+    var done = false;
+    function fin() { if (!done) { done = true; resolve(); } }
+    function legacy() {
+      var b = new URLSearchParams();
+      Object.keys(fields).forEach(function (k) { if (fields[k]) b.append('fields[' + k + ']', fields[k]); });
+      b.append('groups[]', group); b.append('ml-submit', '1'); b.append('anticsrf', 'true');
+      return fetch(PA_ML_ENDPOINT, { method: 'POST', mode: 'no-cors', body: b, keepalive: true });
+    }
+    try {
+      fetch('/.netlify/functions/subscribe', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ fields: fields, groups: [group] }), keepalive: true })
+        .then(function (r) { if (!r.ok) throw new Error('fn'); })
+        .catch(function () { return legacy().catch(function () {}); })
+        .then(fin, fin);
+    } catch (e) { fin(); }
+    setTimeout(fin, 2500);
+  });
+}
+function paBadEmail(input) {
+  input.setCustomValidity('Please check your email address.');
+  input.reportValidity();
+  input.oninput = function () { this.setCustomValidity(''); };
+}
+function handleDiagForm(e) {
+  e.preventDefault();
+  var f = e.target;
+  if (f.diagTrap && f.diagTrap.value) return;
+  var em = paCleanEmail(f.diagEmail.value);
+  if (!em) { paBadEmail(f.diagEmail); return; }
+  f.diagEmail.value = em;
+  var btn = f.querySelector('button[type=submit]');
+  if (btn) btn.disabled = true;
+
+  // Fire the Google Ads conversion for this diagnostic call request
+  if (typeof gtag === 'function') {
+    gtag('event', 'conversion', {
+      'send_to': 'AW-18374410458/2CyuCJGkn90cENqBzblE',
+      'value': 1.0,
+      'currency': 'GBP'
+    });
+  }
+
+  paSend({ email: em, name: f.diagName.value, company: f.diagCompany.value, phone: f.diagPhone.value, annual_revenue: f.diagRevenue.value, main_challenge: f.diagChallenge.value, enquiry_source: 'Homepage diagnostic call request' }, '203511232518423775').then(function () {
+    // Send the visitor straight to the booking calendar to pick a time
+    window.location.href = 'https://calendar.app.google/UDkKf9Pp2jSy8amT7';
+  });
+}
+function handleContactForm(e) {
+  e.preventDefault();
+  var f = e.target;
+  if (f.contactTrap && f.contactTrap.value) return;
+  var em = paCleanEmail(f.contactEmail.value);
+  if (!em) { paBadEmail(f.contactEmail); return; }
+  f.contactEmail.value = em;
+  var btn = f.querySelector('button[type=submit]');
+  if (btn) btn.disabled = true;
+  paSend({ email: em, name: f.contactName.value, company: f.contactCompany.value, enquiry_message: f.contactMessage.value, enquiry_source: 'Contact page' }, '203511231937512972').then(function () {
+    document.getElementById('success-modal').style.display = 'flex';
+    f.reset();
+    if (btn) btn.disabled = false;
+  });
+}
+function closeModal() {
+  document.getElementById('success-modal').style.display = 'none';
+}
+
+
+// ── INIT ─────────────────────────────────────────────────────
+document.addEventListener('DOMContentLoaded', function() {
+  var validPages = ['home','services','diagnostic','about','cases','insights','contact'];
+  var hash = window.location.hash.replace('#', '');
+  showPage(validPages.indexOf(hash) !== -1 ? hash : 'home');
+  initReveal();
+});
+window.addEventListener('hashchange', function() {
+  var validPages = ['home','services','diagnostic','about','cases','insights','contact'];
+  var hash = window.location.hash.replace('#', '');
+  if (validPages.indexOf(hash) !== -1) showPage(hash);
+});
+</script>
+</body>
+</html>

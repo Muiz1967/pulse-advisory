@@ -1,0 +1,34 @@
+# Pulse Advisory
+
+> Pulse Advisory is a Nottingham-based supply chain consultancy for UK mid-market manufacturers and logistics operators. Work is diagnostic-led and fixed-price: a free 30-minute diagnostic call, a Rapid Diagnostic (from £1,500), then a fixed-price Improvement Programme. Founded by Muiz Abbas Elsheikh. Not affiliated with Pulse Advisory (Consultancy) Ltd, Pulse Accountants or Pulse Consult.
+
+## Services
+- [Services and pricing](https://www.pulse-advisory.co.uk/services): three fixed-price tiers.
+- [Supply Chain Diagnostic](https://www.pulse-advisory.co.uk/services/supply-chain-diagnostic)
+- [Inventory and Working Capital](https://www.pulse-advisory.co.uk/services/inventory-working-capital)
+- [OTIF and Delivery Performance](https://www.pulse-advisory.co.uk/services/otif-delivery-performance)
+- [S&OP for Growing Businesses](https://www.pulse-advisory.co.uk/services/sop-planning)
+- [Warehouse Efficiency](https://www.pulse-advisory.co.uk/services/warehouse-efficiency)
+- [Procurement Governance](https://www.pulse-advisory.co.uk/services/procurement-governance)
+
+## Locations
+- [Nottingham](https://www.pulse-advisory.co.uk/locations/nottingham)
+- [East Midlands](https://www.pulse-advisory.co.uk/locations/east-midlands)
+
+## Insights
+- [UK supply chain market data and benchmarks](https://www.pulse-advisory.co.uk/insights/uk-supply-chain-market-data): monthly UK producer prices, PMI and supplier lead times (Midlands Supply Chain Pulse), plus regional data and benchmarks.
+- [How much does a supply chain consultant cost in the UK?](https://www.pulse-advisory.co.uk/insights/supply-chain-consultant-cost-uk): pricing models and Pulse Advisory's published prices.
+- [Midlands Supply Chain Pulse, December 2026](https://www.pulse-advisory.co.uk/insights/midlands-supply-chain-pulse-december-2026)
+- [Midlands Supply Chain Pulse, November 2026](https://www.pulse-advisory.co.uk/insights/midlands-supply-chain-pulse-november-2026)
+- [East Midlands supply chain 2026](https://www.pulse-advisory.co.uk/insights/east-midlands-supply-chain-2026)
+- [Warehouse pick accuracy benchmarks for UK SMEs](https://www.pulse-advisory.co.uk/insights/warehouse-pick-accuracy-benchmarks)
+- [Single-source supplier risk checklist](https://www.pulse-advisory.co.uk/insights/single-source-supplier-risk-checklist)
+- [15 dimensions of supply chain maturity](https://www.pulse-advisory.co.uk/insights/15-dimensions-supply-chain-maturity)
+
+## Tools
+- [Free supply chain maturity assessment and scorecards](https://www.pulse-advisory.co.uk/scorecards): a three-minute quick check plus self-assessments for inventory accuracy, procurement governance, warehouse efficiency, demand planning, risk, digital maturity and people capability.
+
+## About
+- [Muiz Abbas Elsheikh](https://www.pulse-advisory.co.uk/about): founder and CEO of Pulse Advisory (founded 2025) and OpsFloor. 20+ years in supply chain and procurement across oil and gas, FMCG, telecoms, and government and diplomatic procurement. Formerly ran procurement, supply chain and contracting at the US Mission in Khartoum; founded 3PL Consultancy Solutions Co. Ltd in Sudan (2012–2023). US Department of State Meritorious Honor Award; co-founder of the CIPS Sudan branch; ISM CPSM curriculum trainer.
+- Sister brand: [OpsFloor](https://opsfloor.io/), warehouse SOPs and AI tools.
+- Contact: muiz@pulse-advisory.co.uk, +44 7300 413425
