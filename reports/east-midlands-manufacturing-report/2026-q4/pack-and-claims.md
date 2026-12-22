@@ -41,7 +41,7 @@ Make UK's national survey of manufacturers shows output, orders, hiring and inve
 
 The East Midlands Chamber's survey of 297 regional firms shows UK sales down 2%, UK orders down 6%, and 77 in every 100 firms below full capacity.
 
-Over the same period, UK producer input prices were up 10.0% on the year, against 5.0% for output prices.
+Meanwhile, UK producer input prices were up 10.0% in the year to November, against 5.0% for output prices.
 
 The surveys cover different groups, so they are not like for like. Together they suggest the pressure is in how well each order flows through the operation, not in the size of the factory.
 
@@ -59,7 +59,7 @@ I have read both December surveys side by side.
 
 Manufacturers nationally report their best confidence in five years. East Midlands firms report falling UK sales and orders, and 77 in 100 are below full capacity. Different groups, so not like for like.
 
-What stands out is how much room there is in the operation. Spare capacity, rising input costs and soft orders leave little margin for slow flow.
+What stands out is how much room there is in the operation. Spare capacity, rising input costs and soft orders leave little room for slow flow.
 
 The Q4 report has the figures and sources: https://www.pulse-advisory.co.uk/insights/east-midlands-manufacturing-report-q4-2026
 
