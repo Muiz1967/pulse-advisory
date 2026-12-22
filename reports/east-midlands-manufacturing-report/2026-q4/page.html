@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Upbeat factories, softer order books: the East Midlands in Q4 2026 | Pulse Advisory Insights</title>
+<meta name="description" content="Manufacturers are at a five-year high on confidence, yet East Midlands firms report falling sales and orders and 77% below capacity. What the Q4 2026 data says, and where the gap sits.">
+<link rel="canonical" href="https://www.pulse-advisory.co.uk/insights/east-midlands-manufacturing-report-q4-2026">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Upbeat factories, softer order books: the East Midlands in Q4 2026">
+<meta property="og:description" content="Manufacturers are at a five-year high on confidence, yet East Midlands firms report falling sales and orders and 77% below capacity. What the Q4 2026 data says, and where the gap sits.">
+<meta property="og:url" content="https://www.pulse-advisory.co.uk/insights/east-midlands-manufacturing-report-q4-2026">
+<meta property="og:image" content="https://www.pulse-advisory.co.uk/og-east-midlands-manufacturing-q4-2026.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root{
+    --paper:#F1F3F8; --panel:#FFFFFF; --ink:#14183A; --text:#2A2F45; --muted:#5B6278;
+    --gold:#C18F35; --gold-text:#85590F; --slate:#A5AEC0; --line:#D9DDE8;
+    --head:"Helvetica Neue","Arial Narrow",Arial,sans-serif;
+    --body:Georgia,"Times New Roman",serif;
+  }
+  *{ box-sizing:border-box; }
+  html{ scroll-padding-top:env(safe-area-inset-top,0px); }
+  body{ margin:0; background:var(--paper); color:var(--text); font-family:var(--body);
+        font-size:19px; line-height:1.65; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px); }
+  a{ color:var(--ink); }
+  a:focus-visible, .btn:focus-visible{ outline:3px solid var(--gold); outline-offset:3px; }
+
+  .top{ max-width:760px; margin:0 auto; padding:28px 22px 0; display:flex; justify-content:space-between;
+        font-family:var(--head); font-size:14px; color:var(--muted); }
+  .top a{ text-decoration:none; font-weight:700; color:var(--ink); }
+
+  header, .col{ max-width:760px; margin:0 auto; padding:0 22px; }
+  .meta{ font-family:var(--head); font-size:15px; color:var(--muted); margin:56px 0 22px; }
+  .meta strong{ color:var(--ink); }
+  h1{ font-family:var(--head); font-weight:800; color:var(--ink); font-size:clamp(56px,11vw,112px);
+      line-height:.92; letter-spacing:-.045em; margin:0 0 34px; }
+  .lede{ font-size:clamp(21px,2.6vw,25px); line-height:1.5; color:var(--text); margin:0 0 40px; }
+
+  h2{ font-family:var(--head); font-weight:800; color:var(--ink); font-size:32px; letter-spacing:-.02em; line-height:1.15; margin:56px 0 14px; }
+  h3{ font-family:var(--head); font-weight:700; color:var(--ink); font-size:20px; margin:26px 0 4px; }
+  p{ margin:0 0 20px; }
+  .col p, .col li{ max-width:66ch; }
+
+  .legend{ font-family:var(--head); font-size:14px; color:var(--muted); display:flex; gap:22px; margin:0 0 14px; }
+  .legend i{ display:inline-block; width:12px; height:12px; margin-right:7px; vertical-align:-1px; }
+
+  .fig{ background:var(--panel); border-top:4px solid var(--ink); padding:26px 28px 22px; margin:34px 0; }
+  .fig.gold{ border-top-color:var(--gold); }
+  .fig .tag{ font-family:var(--head); font-size:14px; font-weight:700; color:var(--gold-text); margin:0 0 2px; }
+  .fig h4{ font-family:var(--head); font-size:26px; font-weight:800; color:var(--ink); margin:0 0 4px; letter-spacing:-.02em; }
+  .fig .sub{ font-family:var(--head); font-size:15px; color:var(--muted); margin:0 0 22px; }
+  .src{ font-family:var(--head); font-size:13.5px; line-height:1.5; color:var(--muted); border-top:1px solid var(--line); margin:22px 0 0; padding-top:12px; max-width:none; }
+
+  /* diverging bars */
+  .drow{ display:grid; grid-template-columns:120px 1fr 86px; align-items:center; gap:12px; margin:0 0 10px; font-family:var(--head); font-size:15px; color:var(--ink); }
+  .drow .lab{ text-align:right; font-weight:700; }
+  .drow .track{ position:relative; height:26px; }
+  .drow .bar{ position:absolute; top:0; height:26px; background:var(--slate); }
+  .drow .zero{ position:absolute; top:-4px; bottom:-4px; width:2px; background:var(--ink); }
+  .drow .val{ color:var(--muted); font-size:14px; }
+  .drow.em .bar{ background:var(--gold); } .drow.em .lab, .drow.em .val{ color:var(--gold-text); font-weight:800; }
+
+  /* left aligned bars */
+  .hrow{ display:grid; grid-template-columns:150px 1fr 76px; align-items:center; gap:12px; margin:0 0 10px; font-family:var(--head); font-size:15px; color:var(--ink); }
+  .hrow .lab{ text-align:right; font-weight:700; }
+  .hrow .bar{ height:26px; background:var(--slate); }
+  .hrow.em .bar{ background:var(--gold); } .hrow.em .lab, .hrow.em .val{ color:var(--gold-text); font-weight:800; }
+  .hrow .val{ font-size:14px; color:var(--muted); }
+
+  .three{ display:grid; grid-template-columns:repeat(3,1fr); gap:0; margin:6px 0 0; }
+  .three div{ padding:4px 18px 4px 0; }
+  .three b{ display:block; font-family:var(--head); font-weight:800; font-size:54px; line-height:1; color:var(--ink); letter-spacing:-.03em; }
+  .three span{ font-family:var(--head); font-size:15px; line-height:1.4; color:var(--muted); display:block; margin-top:6px; }
+
+  .cap-row{ display:flex; gap:56px; align-items:center; flex-wrap:wrap; }
+  .dots{ display:grid; grid-template-columns:repeat(10,1fr); gap:9px; width:100%; max-width:330px; flex:0 0 auto; }
+  .dots i{ display:block; aspect-ratio:1; background:#D9DDE8; }
+  .dots i.on{ background:var(--gold); }
+  .cap-text{ flex:1 1 240px; }
+  .cap-text .big{ font-family:var(--head); font-weight:800; font-size:clamp(84px,12vw,120px); line-height:.9; color:var(--gold); letter-spacing:-.05em; margin:0 0 14px; }
+  .cap-text .lead{ font-family:var(--head); font-weight:800; font-size:26px; line-height:1.25; color:var(--ink); letter-spacing:-.015em; margin:0 0 18px; max-width:18ch; }
+  .cap-text .note{ font-family:var(--head); font-size:19px; line-height:1.55; color:var(--muted); margin:0; }
+
+  blockquote{ margin:34px 0; padding:0 0 0 22px; border-left:5px solid var(--gold); font-family:var(--head); font-weight:800; font-size:26px; line-height:1.25; color:var(--ink); letter-spacing:-.015em; }
+
+  .cta{ background:var(--ink); color:#fff; padding:36px 28px; margin:52px 0 30px; }
+  .cta h2{ color:#fff; margin:0 0 10px; font-size:28px; }
+  .cta p{ color:#DDE1EE; }
+  .btn{ display:inline-block; background:var(--gold); color:var(--ink); font-family:var(--head); font-weight:800; text-decoration:none; padding:14px 22px; font-size:17px; }
+
+  .sources{ font-family:var(--head); font-size:14.5px; color:var(--muted); line-height:1.55; }
+  .sources h2{ font-size:22px; margin-top:40px; }
+  .sources ol{ padding-left:20px; margin:0 0 18px; }
+  .sources li{ margin-bottom:8px; max-width:none; }
+  footer{ max-width:760px; margin:0 auto; padding:10px 22px 60px; font-family:var(--head); font-size:13.5px; color:var(--muted); }
+
+    .note2{ font-family:var(--head); font-size:15px; color:var(--muted); margin:-6px 0 0; }
+  @media (max-width:640px){
+    body{ font-size:18px; }
+    .drow{ grid-template-columns:96px 1fr 70px; gap:8px; font-size:14px; }
+    .hrow{ grid-template-columns:112px 1fr 64px; gap:8px; font-size:14px; }
+    .fig{ padding:22px 16px 18px; }
+    .three{ grid-template-columns:1fr; gap:18px; }
+    .cap-row{ gap:28px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="top"><a href="https://www.pulse-advisory.co.uk/">PULSE ADVISORY</a><a href="https://www.pulse-advisory.co.uk/insights">All insights</a></div>
+
+<header>
+  <p class="meta"><strong>Muiz Elsheikh</strong>, Founder, Pulse Advisory &nbsp;&nbsp; East Midlands Manufacturing Report, Q4 2026 &nbsp;&nbsp; 22 December 2026 &nbsp;&nbsp; 5 minute read</p>
+  <h1>Upbeat<br>factories.<br>Softer<br>orders.</h1>
+  <p class="lede">UK manufacturers report confidence in their own performance at its highest since 2021. East Midlands firms say sales and orders fell last quarter, and more than three in four are running below capacity. Both can be true. The gap between them is where supply chains earn or lose money.</p>
+</header>
+
+<main class="col">
+
+  <h2>The short version</h2>
+  <p>Two surveys published on 14 December 2026 point in different directions. Make UK's national survey of manufacturers shows output, orders, hiring and investment all strengthening. The East Midlands Chamber's regional survey of local firms shows UK sales down 2% and orders down 6% on the previous quarter. Producer input prices are rising about twice as fast as output prices. Strong confidence, weak order books and rising costs in the same quarter leave little room for a slow operation.</p>
+
+  <h2>What East Midlands firms report</h2>
+  <p>The Chamber's Q4 2026 survey, run with the University of Leicester, heard from 297 East Midlands firms. It is the last survey of the year.</p>
+
+  <section class="fig gold" aria-labelledby="f1">
+    <p class="tag">Figure 1</p>
+    <h4 id="f1">A softer quarter</h4>
+    <p class="sub">East Midlands firms, Q4 2026 compared with Q3 2026</p>
+    <div class="three">
+      <div><b>-2%</b><span>UK sales on the previous quarter</span></div>
+      <div><b>-6%</b><span>UK orders on the previous quarter</span></div>
+      <div><b>50%</b><span>of firms expect to raise prices, up from 40% in Q3</span></div>
+    </div>
+    <p class="src">Overseas sales rose 2% and overseas orders were unchanged. Source: East Midlands Chamber Quarterly Economic Survey, Q4 2026, with the University of Leicester, published 14 December 2026. 297 firms. The Chamber does not state a sector split for these results, so treat them as East Midlands firms generally, not manufacturers only.</p>
+  </section>
+
+  <section class="fig" aria-labelledby="f2">
+    <p class="tag">Figure 2</p>
+    <h4 id="f2">The capacity paradox, again</h4>
+    <p class="sub">Out of every 100 East Midlands firms in Q4 2026</p>
+    <div class="cap-row">
+      <div class="dots" id="dots" role="img" aria-label="77 of 100 squares filled, showing 77 in every 100 firms below full capacity"></div>
+      <div class="cap-text">
+        <p class="big">77</p>
+        <p class="lead">are below full capacity, up from 72 in Q3.</p>
+        <p class="note">Spare capacity isn't the problem.<br>Flow through the factory is.</p>
+      </div>
+    </div>
+    <p class="src">Source: East Midlands Chamber Quarterly Economic Survey, Q4 2026, published 14 December 2026. Q3 comparison from the Chamber's Q3 2026 survey (22 September 2026). The Q4 release describes the Q3 to Q4 move as 5 points.</p>
+  </section>
+
+  <p>Recruitment remains hard. 58% of firms reported difficulty finding suitable staff, down 2 points from Q3, and 21% are considering growing their workforce, down from 23%. Inflation remains the top concern, corporate taxation the second, and interest rates have moved into the top three.</p>
+
+  <h2>What manufacturers report nationally</h2>
+  <p>Make UK's Q4 2026 Manufacturing Outlook, produced with S&amp;W, paints a stronger picture. These are UK-wide balances, not East Midlands results. A balance is the share of firms reporting an increase less the share reporting a fall.</p>
+
+  <section class="fig" aria-labelledby="f3">
+    <p class="tag">Figure 3</p>
+    <h4 id="f3">Manufacturers regain momentum</h4>
+    <p class="sub">UK manufacturers, balance of firms, Q4 2026 (Q3 in brackets)</p>
+    <div id="fig3" role="img" aria-label="Bar chart of Make UK balances. Output plus 27, up from plus 10. Orders plus 18, up from plus 13. Employment plus 19, up from plus 3. Investment plus 29, up from plus 15."></div>
+    <p class="src">Source: Make UK Manufacturing Outlook, Quarter 4 2026, with S&amp;W, published 14 December 2026. UK-wide manufacturers. Make UK reports confidence in firms' own performance at its highest since Q4 2021.</p>
+  </section>
+
+  <p>Separately, Oxford Economics, whose forecasts Make UK cites, has raised its view of UK manufacturing output growth to 1.6% for 2026 and 0.8% for 2027, from 1.2% and 0.3% previously.</p>
+
+  <h2>Reading the two together</h2>
+  <p>The surveys cover different groups. One is national manufacturers, the other is firms across the region. They should not be added together or compared as like for like. What they do suggest is a quarter in which sentiment among manufacturers improved faster than order books did for firms in this region. That is our reading, not a finding of either survey.</p>
+  <p>It matters because confidence is not cash. When most firms have spare capacity and input costs are climbing, a better mood does not pay the bill. Converting each order into a shipped product faster and at lower cost does.</p>
+
+  <h2>Cost pressure has not eased</h2>
+
+  <section class="fig" aria-labelledby="f4">
+    <p class="tag">Figure 4</p>
+    <h4 id="f4">Input prices still outrun output prices</h4>
+    <p class="sub">UK producer price inflation, year to November 2026</p>
+    <div id="fig4" role="img" aria-label="Bar chart. Input prices up 10.0 percent, output prices up 5.0 percent in the year to November 2026."></div>
+    <p class="src">Source: ONS, Producer price inflation, UK: November 2026, released 16 December 2026. UK-wide. The October input rate was revised to 11.0%. Pulse Advisory calculation: 10.0 less 5.0 is a 5.0 percentage point gap. Output prices include business margins, so the gap is a sign of cost pressure, not a measure of margins.</p>
+  </section>
+
+  <p>The monthly picture is calmer. Input prices fell 0.5% in November after a revised 2.4% rise in October, while output prices rose 0.1%. A one month dip does not undo a year of increases.</p>
+
+  <blockquote>When orders are soft and costs are not, the only lever left is how well the operation runs.</blockquote>
+
+  <h2>What to do in Q1 2027</h2>
+  <h3>Follow one order from arrival to dispatch</h3>
+  <p>Count every handoff and every wait. The delay is rarely where the business expects it.</p>
+  <h3>Check the stock report against the shelf</h3>
+  <p>If they do not match, every plan built on the report is guesswork. Fix accuracy before buying more.</p>
+  <h3>Reprice your exposed supplies with your own data</h3>
+  <p>With input prices up 10.0% year on year, negotiate from your own volumes and your own alternatives, and put a second source behind anything that would stop the line.</p>
+  <h3>Protect skills while hiring is hard</h3>
+  <p>With 58% of firms struggling to find staff, cutting training now deepens the dependence on a few people.</p>
+
+  <section class="cta">
+    <h2>If this sounds like your operation</h2>
+    <p>If you run a manufacturing or logistics business in the East Midlands, book a free 30-minute diagnostic call. I'll tell you what I'd look at first, and honestly whether you need outside help at all.</p>
+    <a class="btn" href="https://www.pulse-advisory.co.uk/contact">Book a free diagnostic call</a>
+  </section>
+
+  <section class="sources">
+    <h2>Sources and data periods</h2>
+    <ol>
+      <li>East Midlands Chamber with the University of Leicester, Quarterly Economic Survey, Q4 2026. Published 14 December 2026. 297 East Midlands firms. Comparisons are with Q3 2026. Sector scope not stated. <a href="https://www.emc-dnl.co.uk/2026/12/14/domestic-sales-and-orders-have-fallen-expectation-of-profitability-is-down-and-price-rises-are-likely-says-last-chamber-survey-of-2026/">Chamber release</a>.</li>
+      <li>Make UK with S&amp;W, Manufacturing Outlook, Quarter 4 2026. Published 14 December 2026. UK-wide manufacturers. Survey period and sample size not stated on the report page. <a href="https://www.makeuk.org/insights/reports/manufacturing-outlook-2026-q4">Make UK report page</a>.</li>
+      <li>Office for National Statistics, <a href="https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/producerpriceinflation/november2026">Producer price inflation, UK: November 2026</a>. Released 16 December 2026. Latest 12 months of data subject to revision.</li>
+    </ol>
+    <p>All figures were checked against these publications on 22 December 2026. Newer editions may have been released since. The final December S&amp;P Global UK Manufacturing PMI is due on 4 January 2027 and is not used in this report.</p>
+  </section>
+
+</main>
+
+<footer>&copy; Pulse Advisory. Nottingham, UK. Figures are as published by the sources above; interpretations are Pulse Advisory's own.</footer>
+
+<script>
+(function(){
+  var esc=function(s){return String(s).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c];});};
+  var out="";
+  var rows=[["Investment",29,"+29 (+15)"],["Output",27,"+27 (+10)"],["Employment",19,"+19 (+3)"],["Orders",18,"+18 (+13)"]];
+  rows.forEach(function(r){ out+='<div class="hrow em"><div class="lab">'+esc(r[0])+'</div><div><div class="bar" style="width:'+(r[1]/32*100)+'%"></div></div><div class="val">'+esc(r[2])+'</div></div>'; });
+  document.getElementById("fig3").innerHTML=out;
+  out="";
+  [["Input prices",10.0,"10.0%",true],["Output prices",5.0,"5.0%",false]].forEach(function(r){ out+='<div class="hrow'+(r[3]?' em':'')+'"><div class="lab">'+esc(r[0])+'</div><div><div class="bar" style="width:'+(r[1]/12*100)+'%"></div></div><div class="val">'+esc(r[2])+'</div></div>'; });
+  document.getElementById("fig4").innerHTML=out;
+  var d="";for(var i=0;i<100;i++){d+='<i'+(i<77?' class="on"':'')+'></i>';}
+  document.getElementById("dots").innerHTML=d;
+})();
+</script>
+<noscript><p style="max-width:760px;margin:0 auto;padding:0 22px;font-family:Arial,sans-serif">Charts need JavaScript. Key figures: UK sales -2% and orders -6% (East Midlands Chamber, Q4 2026); 77 in 100 firms below full capacity; Make UK Q4 2026 balances: output +27, orders +18, employment +19, investment +29; UK input prices +10.0% and output prices +5.0% in the year to November 2026.</p></noscript>
+</body>
+</html>
